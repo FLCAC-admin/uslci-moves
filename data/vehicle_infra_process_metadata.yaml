@@ -5,7 +5,7 @@ description: >
     heavy-duty truck with a [POWERTRAIN] powertrain, based on GREET medium- and
     heavy-duty vehicle (MHDV) vehicle-cycle component bills of materials. The
     reference flow is 1 Item(s) of vehicle materials (not a full manufacturing
-    inventory). Lifetime vehicle miles traveled in the source data are
+    inventory), i.e., 1 truck. Lifetime vehicle miles traveled are assumed to be
     [LIFETIME_VMT] miles ([LIFETIME_KM] km); gross vehicle weight rating used
     in the source files is [GVWR_LBS] lb.
 
@@ -26,76 +26,62 @@ vehicle_descriptions:
         vehicle-cycle report (medium heavy-duty, FHWA Class 6). Material
         inventory covers truck body, chassis, powertrain/transmission (as
         applicable), electric-drive components (as applicable), van-box, and
-        lift-gates. Batteries, fluids, and tire replacements are excluded in v1.
+        lift-gates. Batteries, fluids, and tire replacements are excluded.
     Class 8 day cab: >
         Class 8 day-cab combination tractor with trailer systems as defined in
         the GREET MHDV vehicle-cycle report. Material inventory covers truck
         body, chassis, powertrain/transmission (as applicable), electric-drive
         components (as applicable), and trailer body/chassis/auxiliary.
-        Batteries, fluids, and tire replacements are excluded in v1.
+        Batteries, fluids, and tire replacements are excluded.
     Class 8 sleeper cab: >
         Class 8 sleeper-cab combination tractor with trailer systems as defined
         in the GREET MHDV vehicle-cycle report. Material inventory covers truck
         body (including sleeper-related mass), chassis, powertrain/transmission
         (as applicable), electric-drive components (as applicable), and trailer
         body/chassis/auxiliary. Batteries, fluids, and tire replacements are
-        excluded in v1.
+        excluded.
 
 ## LCI method
 
 inventory_method_description: >
-    Subsystem weights from GREET Tables 17–19 are combined with material
-    composition shares from Tables 23–25 to produce absolute material masses
-    (lb) per vehicle. Masses are converted to kg for openLCA exchanges. GREET
-    composite and each-of material rows are equal-split into named constituents
-    before mapping to USLCI technosphere flows. The same USLCI flow may appear
-    on multiple exchanges, distinguished by exchange description (vehicle
-    component / subsystem).
+    Subsystem weights from GREET Tables 17-19 are combined with material
+    composition shares from Tables 23-25 to produce absolute material masses
+    (lb) per vehicle. GREET composite and each-of material rows are equal-split
+    into named constituents before mapping to USLCI technosphere flows. The same
+    USLCI flow may appear on multiple exchanges, distinguished by exchange
+    description (vehicle component / subsystem).
 
 modeling_constants_description: >
-    Inventory remains in source pounds until processing; conversion uses
-    1 lb = 0.45359237 kg. Functional unit is 1 vehicle (Item(s)), not
-    mass- or distance-normalized.
+    Functional unit is 1 vehicle (Item(s)), not mass- or distance-normalized.
 
 ## Data Source information
 
 completeness_description: >
     This is a vehicle materials inventory (component bill of materials mapped
     to USLCI material production flows), not a complete vehicle manufacturing
-    process. Explicitly excluded in v1: traction and lead-acid batteries;
-    fluids; tire replacements and other lifetime replacements; forming,
-    assembly, paint, and end-of-life. Materials without a USLCI target are
-    retained as new product flows under Technosphere flows / CUTOFF Flows
-    (no default provider); cut-off mass share is reported at build time. Some
-    proxies are weak (see mapping Notes) and should be reviewed before Commons
-    publication.
+    process. Explicitly excluded: traction and lead-acid batteries; fluids;
+    tire replacements and other lifetime replacements; forming, assembly,
+    paint, and end-of-life. Materials without a USLCI target are retained as
+    CUTOFF Flows (no default provider).
 
 data_selection_description: >
     GREET MHDV vehicle-cycle component tables for Class 6 pickup and delivery,
     Class 8 day cab, and Class 8 sleeper cab. Processes are generated for all
-    GREET powertrain columns (internal combustion engine, hybrid electric,
-    battery electric, and fuel cell).
+    GREET powertrains (internal combustion engine, hybrid electric, battery
+    electric, and fuel cell).
 
 data_treatment_description: >
-    Component labels lost in flat source CSVs were re-attached by aligning
-    row blocks to Tables 17–19 × 23–25. Wheels and Tires combined weights are
-    split equally to match source CSV tire/wheel amounts. Documented mass
-    deltas versus Table 17–19 totals arise where composition percentages do
-    not sum to 100% or where each-of rows encode a single share.
+    Documented mass deltas versus Table 17-19 totals arise where composition
+    percentages do not sum to 100% or where each-of rows encode a single share.
 
 sampling_description: >
     Not applicable; secondary literature and model-based component tables.
 
 data_collection_description: >
-    Material masses transcribed / reconstructed from the 2021 GREET MHDV
-    vehicle-cycle report; USLCI targets drafted from prior crosswalk and
-    resolved against a USLCI exchange extract.
+    Material masses obtained from the 2021 GREET MHDV vehicle-cycle report.
 
 use_advice: >
-    Import alongside USLCI so default providers on material exchanges resolve.
-    Do not interpret these processes as full vehicle manufacturing. For
-    freight LCIs, Phase B links these products into combination-truck
-    transport processes at 1 / lifetime_tkm vehicles per t*km.
+    Do not interpret these processes as full vehicle manufacturing.
 
 sources:
  - anl_greet_mhdv_2021: Iyer (2021) GREET MHDV vehicle-cycle LCI
@@ -107,7 +93,7 @@ project_description: >
     transportation workstream (uslci-moves vehicle infrastructure module).
 
 data_generator:
-    USLCI: 'ERG'
+    USLCI: 'ERG' # Change to NLR!
 
 data_documentor:
     USLCI: 'ERG'
