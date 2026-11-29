@@ -1,0 +1,11 @@
+{
+  "@type": "Source",
+  "@id": "d7c69817-2c76-3cb6-bae5-aaf1708e5500",
+  "description": "ERG, Vehicle infrastructure materials for heavy-duty trucks, 2026",
+  "lastChange": "2026-11-12T12:00:00Z",
+  "name": "ERG (2026) Vehicle infrastructure materials v1",
+  "textReference": "",
+  "url": "https://github.com/FLCAC-admin/uslci-moves",
+  "version": "00.00.001",
+  "year": "2026"
+}

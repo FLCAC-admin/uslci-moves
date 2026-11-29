@@ -1,0 +1,26 @@
+{
+  "@type": "Flow",
+  "@id": "47f82932-48d7-38d9-9cd1-e4a7b77a735f",
+  "cas": "NaN",
+  "category": "Technosphere flows/CUTOFF Flows",
+  "description": "CUTOFF",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "formula": "NaN",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-03-10T01:23:04Z",
+  "name": "Textile; woven cotton; at plant",
+  "version": "00.00.005"
+}

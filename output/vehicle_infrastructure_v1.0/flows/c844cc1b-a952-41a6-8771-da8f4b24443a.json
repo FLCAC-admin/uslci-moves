@@ -1,0 +1,24 @@
+{
+  "@type": "Flow",
+  "@id": "c844cc1b-a952-41a6-8771-da8f4b24443a",
+  "category": "Technosphere flows/56: Administrative and Support and Waste Management and Remediation Services/5622: Waste Treatment and Disposal",
+  "description": "",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "WASTE_FLOW",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-03-17T18:03:59.209Z",
+  "name": "Glass fiber, reinforced polymer",
+  "version": "00.00.002"
+}

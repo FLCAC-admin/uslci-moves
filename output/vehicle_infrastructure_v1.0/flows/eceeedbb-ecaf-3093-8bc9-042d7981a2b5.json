@@ -1,0 +1,20 @@
+{
+  "@type": "Flow",
+  "@id": "eceeedbb-ecaf-3093-8bc9-042d7981a2b5",
+  "category": "Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Manufacturing",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-11-29T12:00:00Z",
+  "name": "Heavy-duty truck; Class 8 day cab, hybrid electric, vehicle materials",
+  "version": "01.00.000"
+}

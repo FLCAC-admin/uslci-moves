@@ -1,0 +1,11 @@
+{
+  "@type": "Source",
+  "@id": "e02b3e94-3c82-312a-9acd-5a9683412129",
+  "description": "Iyer, Rakesh Krishnamoorthy, Life-cycle analysis of the vehicle-cycle impacts of medium- and heavy-duty vehicles in GREET, 2021",
+  "lastChange": "2026-11-13T12:00:00Z",
+  "name": "Iyer (2021) GREET MHDV vehicle-cycle LCI",
+  "textReference": "",
+  "url": "",
+  "version": "00.00.001",
+  "year": "2021"
+}

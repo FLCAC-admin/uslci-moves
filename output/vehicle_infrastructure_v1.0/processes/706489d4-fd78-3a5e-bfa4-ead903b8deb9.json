@@ -1,0 +1,3135 @@
+{
+  "@type": "Process",
+  "@id": "706489d4-fd78-3a5e-bfa4-ead903b8deb9",
+  "category": "31-33: Manufacturing / 3361: Motor Vehicle Manufacturing",
+  "defaultAllocationMethod": "PHYSICAL_ALLOCATION",
+  "description": "This dataset represents the materials required to produce one Class 8 day cab heavy-duty truck with a hybrid electric powertrain, based on GREET medium- and heavy-duty vehicle (MHDV) vehicle-cycle component bills of materials. The reference flow is 1 Item(s) of vehicle materials (not a full manufacturing inventory), i.e., 1 truck. Lifetime vehicle miles traveled are assumed to be 1e+06 miles (1.60934e+06 km); gross vehicle weight rating used in the source files is 46500.5 lb.",
+  "dqEntry": "(3;3)",
+  "dqSystem": {
+    "@type": "DQSystem",
+    "@id": "70bf370f-9912-4ec1-baa3-fbd4eaf85a10",
+    "name": "US EPA - Process Pedigree Matrix"
+  },
+  "exchangeDqSystem": {
+    "@type": "DQSystem",
+    "@id": "d13b2bc4-5e84-4cc8-a6be-9101ebb252ff",
+    "name": "US EPA - Flow Pedigree Matrix"
+  },
+  "exchanges": [
+    {
+      "amount": 216.8352965548,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "60970f46-7a3f-47d7-ab17-e102327bed27"
+      },
+      "description": "Body and Glass",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "645b107e-dca0-40f0-93c5-b411a41866c4",
+        "category": "Technosphere flows/31-33: Manufacturing/3272: Glass and Glass Product Manufacturing",
+        "name": "Glass fiber, reinforced polymer"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 142.654800365,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "21aeedbf-933a-3570-8b9e-a44dc6fa6637"
+      },
+      "description": "Body and Glass",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "a0fb699f-0085-3ad2-99bf-e4ea891e61ba",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum primary ingot; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 108.4176482774,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "06d602eb-5cfd-4825-8141-f524022439e5"
+      },
+      "description": "Body and Glass",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "6282c1be-b79e-3e7f-9d70-b7ee3c1e67b7",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Flat glass; uncoated; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 85.592880219,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Body and Glass",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 22.8247680584,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Body and Glass",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 337.0100590626,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Interior",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 191.74710257010003,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Interior",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 29.0525912985,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ab2436bc-97db-3154-898e-2c49ca4b698e"
+      },
+      "description": "Interior",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "5acf07ec-9122-3be0-96be-9362ef4f1463",
+        "category": "Technosphere flows/31-33: Manufacturing/3315: Foundries",
+        "name": "Aluminum cast; semi-permanent mold, SPM; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 17.4315547791,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Interior",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 5.8105182597,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "21aeedbf-933a-3570-8b9e-a44dc6fa6637"
+      },
+      "description": "Interior",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "a0fb699f-0085-3ad2-99bf-e4ea891e61ba",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum primary ingot; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 33.974068513000006,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Exterior and Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 33.003380841200006,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Exterior and Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 11.648252061600001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Exterior and Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 6.794813702600001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "06d602eb-5cfd-4825-8141-f524022439e5"
+      },
+      "description": "Exterior and Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "6282c1be-b79e-3e7f-9d70-b7ee3c1e67b7",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Flat glass; uncoated; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 5.8241260308000005,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ab2436bc-97db-3154-898e-2c49ca4b698e"
+      },
+      "description": "Exterior and Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "5acf07ec-9122-3be0-96be-9362ef4f1463",
+        "category": "Technosphere flows/31-33: Manufacturing/3315: Foundries",
+        "name": "Aluminum cast; semi-permanent mold, SPM; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 5.8241260308000005,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Exterior and Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 213.4514974746,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Steer Axle (includes brakes)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 127.38234526709999,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Steer Axle (includes brakes)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.5737943480499997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "a8eb9a6a-e8e6-3da6-a3ab-20dcf68e883a"
+      },
+      "description": "Steer Axle (includes brakes)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aec9945f-f19c-3834-8e26-5f4f92cfcb2b",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum ingot; production mix; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.5737943480499997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Steer Axle (includes brakes)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.5737943480499997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Steer Axle (includes brakes)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.5737943480499997,
+      "description": "Steer Axle (includes brakes)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "6e958fa0-bde9-3745-89ce-94e39cac25b9",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Magnet; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.5737943480499997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Steer Axle (includes brakes)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.5737943480499997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Steer Axle (includes brakes)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 356.3240221772,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Drive Axle (includes brakes and differential assembly)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 73.87205337820001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Drive Axle (includes brakes and differential assembly)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.86908298092,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ab2436bc-97db-3154-898e-2c49ca4b698e"
+      },
+      "description": "Drive Axle (includes brakes and differential assembly)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "5acf07ec-9122-3be0-96be-9362ef4f1463",
+        "category": "Technosphere flows/31-33: Manufacturing/3315: Foundries",
+        "name": "Aluminum cast; semi-permanent mold, SPM; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.86908298092,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Drive Axle (includes brakes and differential assembly)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.86908298092,
+      "description": "Drive Axle (includes brakes and differential assembly)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "6e958fa0-bde9-3745-89ce-94e39cac25b9",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Magnet; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.86908298092,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Drive Axle (includes brakes and differential assembly)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.86908298092,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Drive Axle (includes brakes and differential assembly)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 460.7046983616,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Suspensions (steer and drive axles)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 30.045958588799998,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Suspensions (steer and drive axles)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 10.0153195296,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Suspensions (steer and drive axles)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 49.2057002976,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Shafts (driveshaft, axle, and inter-axle shaft)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 2.0502375124,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Shafts (driveshaft, axle, and inter-axle shaft)",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 231.33210870000002,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "a8eb9a6a-e8e6-3da6-a3ab-20dcf68e883a"
+      },
+      "description": "Wheels",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aec9945f-f19c-3834-8e26-5f4f92cfcb2b",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum ingot; production mix; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 154.29851650290001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Tires",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 76.33959587100001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Tires",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1001.0783605900001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Cradle (frame rails, cross-members), Fifth-wheel, and Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 538.7407296964001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 433.3349347558,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 93.69403994720001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ab2436bc-97db-3154-898e-2c49ca4b698e"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "5acf07ec-9122-3be0-96be-9362ef4f1463",
+        "category": "Technosphere flows/31-33: Manufacturing/3315: Foundries",
+        "name": "Aluminum cast; semi-permanent mold, SPM; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 35.1352649802,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "21aeedbf-933a-3570-8b9e-a44dc6fa6637"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "a0fb699f-0085-3ad2-99bf-e4ea891e61ba",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum primary ingot; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 35.1352649802,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 5.855877496700001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 5.855877496700001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 3.9039183311333336,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 3.9039183311333336,
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "55169678-02d1-350c-b9b3-008de9748b35",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Nickel-chromium alloy; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 3.9039183311333336,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "49f5324b-fc33-36e9-b5af-3c80d73492bd"
+      },
+      "description": "Engine Unit",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "3f2fed05-f530-32e9-b0f9-0dcb5280aa9d",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Steel; stainless 304; flat rolled coil"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 79.4330958344,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "21aeedbf-933a-3570-8b9e-a44dc6fa6637"
+      },
+      "description": "Engine Fuel Storage + Exhaust Systems",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "a0fb699f-0085-3ad2-99bf-e4ea891e61ba",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum primary ingot; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 41.521845549800005,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "fe6f3283-1d80-41dc-8b16-07cff0eff2a0"
+      },
+      "description": "Engine Fuel Storage + Exhaust Systems",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "2e7706cd-84b3-31f9-8b21-dc4979497c6f",
+        "category": "Technosphere flows/31-33: Manufacturing/3271: Clay Product and Refractory Manufacturing",
+        "name": "Ceramic tiles; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 28.8847621216,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Engine Fuel Storage + Exhaust Systems",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 23.468869223800002,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "49f5324b-fc33-36e9-b5af-3c80d73492bd"
+      },
+      "description": "Engine Fuel Storage + Exhaust Systems",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "3f2fed05-f530-32e9-b0f9-0dcb5280aa9d",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Steel; stainless 304; flat rolled coil"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 7.2211905304,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Engine Fuel Storage + Exhaust Systems",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 21.454919101,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.7463306245,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.2473790175000001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.07127880099999997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "a8eb9a6a-e8e6-3da6-a3ab-20dcf68e883a"
+      },
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aec9945f-f19c-3834-8e26-5f4f92cfcb2b",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum ingot; production mix; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.07127880099999997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.07127880099999997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.07127880099999997,
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "ea075dae-0dfc-3ac0-b17a-f3237ef7ffc5",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Grease; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.07127880099999997,
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "6e958fa0-bde9-3745-89ce-94e39cac25b9",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Magnet; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.07127880099999997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.07127880099999997,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Clutch",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 303.4895829196,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 24.702640470200002,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 17.644743193,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0082710395999996,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "a8eb9a6a-e8e6-3da6-a3ab-20dcf68e883a"
+      },
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aec9945f-f19c-3834-8e26-5f4f92cfcb2b",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum ingot; production mix; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0082710395999996,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0082710395999996,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0082710395999996,
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "ea075dae-0dfc-3ac0-b17a-f3237ef7ffc5",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Grease; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0082710395999996,
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "6e958fa0-bde9-3745-89ce-94e39cac25b9",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Magnet; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0082710395999996,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0082710395999996,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Gearbox",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 42.909838202,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 3.492661249,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 2.4947580350000003,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.14255760199999995,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "a8eb9a6a-e8e6-3da6-a3ab-20dcf68e883a"
+      },
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aec9945f-f19c-3834-8e26-5f4f92cfcb2b",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum ingot; production mix; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.14255760199999995,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.14255760199999995,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.14255760199999995,
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "ea075dae-0dfc-3ac0-b17a-f3237ef7ffc5",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Grease; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.14255760199999995,
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "6e958fa0-bde9-3745-89ce-94e39cac25b9",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Magnet; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.14255760199999995,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.14255760199999995,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Final Drive and Coupling",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 29.8826653356,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Traction Motor",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 29.8826653356,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ab2436bc-97db-3154-898e-2c49ca4b698e"
+      },
+      "description": "Traction Motor",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "5acf07ec-9122-3be0-96be-9362ef4f1463",
+        "category": "Technosphere flows/31-33: Manufacturing/3315: Foundries",
+        "name": "Aluminum cast; semi-permanent mold, SPM; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 23.2420730388,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Traction Motor",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.4309127515,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Electronic Controller",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 4.0505798641,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ab2436bc-97db-3154-898e-2c49ca4b698e"
+      },
+      "description": "Electronic Controller",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "5acf07ec-9122-3be0-96be-9362ef4f1463",
+        "category": "Technosphere flows/31-33: Manufacturing/3315: Foundries",
+        "name": "Aluminum cast; semi-permanent mold, SPM; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.6894604024000001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Electronic Controller",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.34473020120000003,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Electronic Controller",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 2.0683812072,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Electronic Controller",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0341906036,
+      "description": "Electronic Controller",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "3c0f22e6-96d7-3cd2-addf-cf4093cec0ee",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Other materials; unspecified; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1285.7438601546,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "21aeedbf-933a-3570-8b9e-a44dc6fa6637"
+      },
+      "description": "Trailer Body",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "a0fb699f-0085-3ad2-99bf-e4ea891e61ba",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum primary ingot; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 958.0052291348001,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "5dd973e3-0fc2-38d8-a25b-51b82ee2c2de"
+      },
+      "description": "Trailer Body",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "ba4fbc4f-a9ab-387c-8bdd-9308dc19f404",
+        "category": "Technosphere flows/Equipment",
+        "name": "Wood fuel; unspecified"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 277.3173031706,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Trailer Body",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1143.5562599307002,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Trailer Chassis",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 381.1854199769,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Trailer Chassis",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 260.8110768263,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "985dab67-fd89-4b41-b23f-b36a5fa2ed07"
+      },
+      "description": "Trailer Chassis",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "99483608-a1a0-358c-89cf-e45cf40c8c20",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Cast iron"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 180.5615147259,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ab2436bc-97db-3154-898e-2c49ca4b698e"
+      },
+      "description": "Trailer Chassis",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "5acf07ec-9122-3be0-96be-9362ef4f1463",
+        "category": "Technosphere flows/31-33: Manufacturing/3315: Foundries",
+        "name": "Aluminum cast; semi-permanent mold, SPM; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 40.1247810502,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "fe6f3283-1d80-41dc-8b16-07cff0eff2a0"
+      },
+      "description": "Trailer Chassis",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "2e7706cd-84b3-31f9-8b21-dc4979497c6f",
+        "category": "Technosphere flows/31-33: Manufacturing/3271: Clay Product and Refractory Manufacturing",
+        "name": "Ceramic tiles; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 185.9093687682,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "88b44b36-2322-39a8-9c54-6b89b1b43cd4"
+      },
+      "description": "Trailer Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "e3d97362-bb7a-3a33-acbf-c2d69c622ed0",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Iron and steel; production mix"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 45.8037575226,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "60970f46-7a3f-47d7-ab17-e102327bed27"
+      },
+      "description": "Trailer Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "645b107e-dca0-40f0-93c5-b411a41866c4",
+        "category": "Technosphere flows/31-33: Manufacturing/3272: Glass and Glass Product Manufacturing",
+        "name": "Glass fiber, reinforced polymer"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 16.1660320668,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "21aeedbf-933a-3570-8b9e-a44dc6fa6637"
+      },
+      "description": "Trailer Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "a0fb699f-0085-3ad2-99bf-e4ea891e61ba",
+        "category": "Technosphere flows/31-33: Manufacturing/3313: Alumina and Aluminum Production and Processing",
+        "name": "Aluminum primary ingot; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 13.471693389,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1103da1a-c993-49b5-a53b-0f1ee9c27ae4"
+      },
+      "description": "Trailer Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "cba81a11-592f-3984-9f10-86b0607258d1",
+        "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+        "name": "Polybutadiene, butadiene rubber, BR; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 2.02075400835,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Trailer Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 2.02075400835,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6373ec73-ca57-47bd-8284-2f3cc25b8637"
+      },
+      "description": "Trailer Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+        "category": "Technosphere flows/CUTOFF Flows",
+        "name": "Copper; at regional storage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 2.02075400835,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f3aad25e-1c89-4b8e-a81b-216028fef017"
+      },
+      "description": "Trailer Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+        "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+        "name": "Polymers; at plant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 2.02075400835,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "49f5324b-fc33-36e9-b5af-3c80d73492bd"
+      },
+      "description": "Trailer Auxiliary",
+      "dqEntry": "(3;3;2;4;3)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "3f2fed05-f530-32e9-b0f9-0dcb5280aa9d",
+        "category": "Technosphere flows/31-33: Manufacturing/3311: Iron and Steel Mills and Ferroalloy Manufacturing",
+        "name": "Steel; stainless 304; flat rolled coil"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0,
+      "description": "",
+      "dqEntry": "",
+      "flow": {
+        "@type": "Flow",
+        "@id": "eceeedbb-ecaf-3093-8bc9-042d7981a2b5",
+        "category": "Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Manufacturing",
+        "name": "Heavy-duty truck; Class 8 day cab, hybrid electric, vehicle materials"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "isAvoidedProduct": false,
+      "isInput": false,
+      "isQuantitativeReference": true,
+      "unit": {
+        "@type": "Unit",
+        "@id": "6dabe201-aaac-4509-92f0-d00c26cb72ab",
+        "name": "Item(s)"
+      }
+    }
+  ],
+  "lastChange": "2026-11-29T12:00:00Z",
+  "location": {
+    "@type": "Location",
+    "@id": "0b3b97fa-6688-3c56-88ee-4ae80ec0c3c2",
+    "name": "United States of America (the)"
+  },
+  "name": "Heavy-duty truck; Class 8 day cab, hybrid electric, vehicle materials",
+  "processDocumentation": {
+    "completenessDescription": "This is a vehicle materials inventory (component bill of materials mapped to USLCI material production flows), not a complete vehicle manufacturing process. Explicitly excluded: traction and lead-acid batteries; fluids; tire replacements and other lifetime replacements; forming, assembly, paint, and end-of-life. Materials without a USLCI target are retained as CUTOFF Flows (no default provider).",
+    "creationDate": "2026-11-29T12:00:00",
+    "dataCollectionDescription": "Material masses obtained from the 2021 GREET MHDV vehicle-cycle report.",
+    "dataDocumentor": {
+      "@type": "Actor",
+      "@id": "38e67478-a915-43d9-ad67-e25db79a4acc",
+      "category": "Organisations",
+      "name": "ERG"
+    },
+    "dataGenerator": {
+      "@type": "Actor",
+      "@id": "38e67478-a915-43d9-ad67-e25db79a4acc",
+      "category": "Organisations",
+      "name": "ERG"
+    },
+    "dataSelectionDescription": "GREET MHDV vehicle-cycle component tables for Class 6 pickup and delivery, Class 8 day cab, and Class 8 sleeper cab. Processes are generated for all GREET powertrains (internal combustion engine, hybrid electric, battery electric, and fuel cell).",
+    "dataTreatmentDescription": "Documented mass deltas versus Table 17-19 totals arise where composition percentages do not sum to 100% or where each-of rows encode a single share.",
+    "geographyDescription": "United States average vehicle material composition applied nationally.",
+    "inventoryMethodDescription": "Subsystem weights from GREET Tables 17-19 are combined with material composition shares from Tables 23-25 to produce absolute material masses (lb) per vehicle. GREET composite and each-of material rows are equal-split into named constituents before mapping to USLCI technosphere flows. The same USLCI flow may appear on multiple exchanges, distinguished by exchange description (vehicle component / subsystem).",
+    "modelingConstantsDescription": "Functional unit is 1 vehicle (Item(s)), not mass- or distance-normalized.",
+    "projectDescription": "This dataset was developed for the Federal LCA Commons under the USLCI transportation workstream (uslci-moves vehicle infrastructure module).",
+    "publication": {
+      "@type": "Source",
+      "@id": "6ead8c12-dfd7-317a-b3a8-b8dabd81e973",
+      "name": "ERG (2025) MOVES onroad v1.0"
+    },
+    "restrictionsDescription": "These U.S. LCI Database Project data (\"Data\") are provided by the National Renewable Energy Laboratory (\"NREL\"), operated by the Alliance for Sustainable Energy, LLC (\"Alliance\") for the US Department of Energy (\"DOE\") under Contract No. DE-AC36-08GO28308. The United States Government (the \"Government\") retains and the user acknowledges that the Government retains a non-exclusive, paid-up, irrevocable, worldwide license to publish or reproduce the published form of these data, or allow others to do so, for Government purposes.\nAccess to and use of these Data shall impose the following obligations on the user, as set forth in this Agreement. The user is granted the right, without any fee or cost, to use, copy, modify, alter, enhance and distribute these Data for any purpose whatsoever, provided that this entire notice appears in all copies of the Data. Any modification, alteration or enhancement of these data shall be identified and documented by the user. Further, the user agrees to credit the DOE/NREL/Alliance in any publication that results from the use of these Data. The names DOE/NREL/Alliance, however, may not be used in any advertising or publicity to endorse or promote any products or commercial entities unless specific written permission is obtained from DOE/NREL/Alliance. The user also understands that DOE/NREL/Alliance is not obligated to provide the user with any support, consulting, training or assistance of any kind with regard to the use of these Data or to provide the user with any updates, revisions or new versions of these Data.\nYOU AGREE TO INDEMNIFY THE GOVERNMENT AND DOE/NREL/ALLIANCE, AND ITS SUBSIDIARIES, AFFILIATES, OFFICERS, AGENTS, AND EMPLOYEES AGAINST ANY CLAIM OR DEMAND, INCLUDING REASONABLE ATTORNEYS' FEES, RELATED TO YOUR USE OF THESE DATA. THESE DATA ARE PROVIDED BY DOE/NREL/ALLIANCE \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE GOVERNMENT OR DOE/NREL/ALLIANCE BE LIABLE FOR ANY SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER, INCLUDING BUT NOT LIMITED TO CLAIMS ASSOCIATED WITH THE LOSS OF DATA OR PROFITS, WHICH MAY RESULT FROM AN ACTION IN CONTRACT, NEGLIGENCE OR OTHER TORTIOUS CLAIM THAT ARISES OUT OF OR IN CONNECTION WITH THE ACCESS, USE OR PERFORMANCE OF THESE DATA.",
+    "samplingDescription": "Not applicable; secondary literature and model-based component tables.",
+    "sources": [
+      {
+        "@type": "Source",
+        "@id": "9070bf28-b4c9-32e4-8222-2df7389bc3c0",
+        "name": "Iyer (2021) GREET MHDV vehicle-cycle LCI"
+      }
+    ],
+    "technologyDescription": "Class 8 day-cab combination tractor with trailer systems as defined in the GREET MHDV vehicle-cycle report. Material inventory covers truck body, chassis, powertrain/transmission (as applicable), electric-drive components (as applicable), and trailer body/chassis/auxiliary. Batteries, fluids, and tire replacements are excluded.",
+    "timeDescription": "Material composition and subsystem weights are from the GREET MHDV vehicle-cycle assessment published in 2021. They do not represent a specific model-year fleet mix.",
+    "useAdvice": "Do not interpret these processes as full vehicle manufacturing.",
+    "validFrom": "2021-01-01T00:00:00",
+    "validUntil": "2021-12-31T00:00:00"
+  },
+  "processType": "UNIT_PROCESS",
+  "version": "01.00.000"
+}

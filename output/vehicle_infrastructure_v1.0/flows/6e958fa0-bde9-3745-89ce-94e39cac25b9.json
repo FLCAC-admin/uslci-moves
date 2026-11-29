@@ -1,0 +1,21 @@
+{
+  "@type": "Flow",
+  "@id": "6e958fa0-bde9-3745-89ce-94e39cac25b9",
+  "category": "Technosphere flows / CUTOFF Flows",
+  "description": "CUTOFF",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-11-29T12:00:00Z",
+  "name": "Magnet; at plant",
+  "version": "01.00.000"
+}

@@ -1,0 +1,23 @@
+{
+  "@type": "Flow",
+  "@id": "ba4fbc4f-a9ab-387c-8bdd-9308dc19f404",
+  "category": "Technosphere flows/Equipment",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-03-30T13:54:21.507Z",
+  "name": "Wood fuel; unspecified",
+  "version": "00.00.006"
+}

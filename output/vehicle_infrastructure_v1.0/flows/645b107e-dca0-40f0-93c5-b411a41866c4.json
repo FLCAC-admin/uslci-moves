@@ -1,0 +1,24 @@
+{
+  "@type": "Flow",
+  "@id": "645b107e-dca0-40f0-93c5-b411a41866c4",
+  "category": "Technosphere flows/31-33: Manufacturing/3272: Glass and Glass Product Manufacturing",
+  "description": "",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-03-17T17:32:29.894Z",
+  "name": "Glass fiber, reinforced polymer",
+  "version": "00.00.003"
+}

@@ -1,0 +1,21 @@
+{
+  "@type": "Flow",
+  "@id": "d41795f8-4705-3835-976a-416b5197006f",
+  "category": "Technosphere flows / CUTOFF Flows",
+  "description": "CUTOFF",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-11-29T12:00:00Z",
+  "name": "Perfluoro sulfonic acid; at plant",
+  "version": "01.00.000"
+}
