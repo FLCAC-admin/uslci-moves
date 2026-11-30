@@ -109,6 +109,13 @@ df = (mapped_df.reset_index(drop=True)
 
 df = df.query('FlowName != "Water"') # Drop water emissions, all values are 0.
 
+# Split gross Atmospheric CO2 into FEDEFL fossil vs biogenic by fuel fossilFraction
+from co2_split import split_co2_by_fossil_fraction
+df = split_co2_by_fossil_fraction(
+    df,
+    data_path / 'MOVES_fuel_fossil_fraction.csv',
+    data_path / 'MOVES_fedefl_flow_mapping.csv')
+
 #%% Update the reference_flow_var for each process
 def remove_parentheses_substring(text):
     # Remove the substring within parentheses
@@ -230,6 +237,10 @@ df_olca = (df_olca
            .query('not(FlowUUID.isna())')
            .drop(columns=['bridge'], errors='ignore')
            )
+# np.where above can leave string 'nan' on reference flows
+df_olca['default_provider'] = df_olca['default_provider'].replace(
+    ['nan', 'None', ''], np.nan)
+df_olca.loc[df_olca['reference'] == True, 'default_provider'] = np.nan
 # df_olca.to_csv(parent_path /'moves_processed_output.csv', index=False)
 
 from flcac_utils.generate_processes import build_flow_dict
