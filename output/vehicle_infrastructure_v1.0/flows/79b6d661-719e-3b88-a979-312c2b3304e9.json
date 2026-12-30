@@ -1,0 +1,20 @@
+{
+  "@type": "Flow",
+  "@id": "79b6d661-719e-3b88-a979-312c2b3304e9",
+  "category": "Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Manufacturing",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-12-30T12:00:00Z",
+  "name": "Heavy-duty truck materials; Class 8 sleeper cab, hybrid electric",
+  "version": "01.00.000"
+}

@@ -11,9 +11,9 @@ FlowContext: 'Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Ma
 ProductUnit: Item(s)
 
 # Naming: ILCD pattern; no acronyms in process or product-flow names.
-# Pattern: Base name; class, powertrain, vehicle materials
+# Pattern: Base name; class, powertrain
 # Product reference flow name == process name (no temporal/geographic qualifiers).
-NamePattern: 'Heavy-duty truck; {class_label}, {powertrain_label}, vehicle materials'
+NamePattern: 'Heavy-duty truck materials; {class_label}, {powertrain_label}'
 
 # Class keys match Iyer et al. (2021) / inventory `vehicle_class` labels (human-readable).
 # lifetime_vmt_mi / gvwr_lbs feed process metadata only; Phase B amortization uses
@@ -40,6 +40,36 @@ MI_TO_KM: 1.609344
 
 # New product flows for materials with no USLCI target (no default provider)
 CUTOFF_CONTEXT: 'Technosphere flows / CUTOFF Flows'
+
+# New bridge processes for mapping rows with Bridge=True, keyed by BridgeFlowName.
+# Modeled on the existing USLCI hardwood bridges to USFS: the new flow sits in
+# CUTOFF_CONTEXT and each input records its intended provider in the exchange
+# description.
+BridgeActors:
+  data_generator:
+    USLCI: 'ERG'
+  data_documentor:
+    USLCI: 'ERG'
+  data_set_owner:
+    USLCI: 'National Renewable Energy Laboratory'
+
+Bridges:
+  'Surfaced dried lumber; hardwood; at planer mill':
+    ProcessName: 'Surfaced dried lumber, hardwood Bridge; USLCI to USFS'
+    ProcessCategory: 'Bridge Processes / USLCI to USFS'
+    description: |-
+      This process links an input in a USLCI process to a provider from the Forestry and Forest Products repository on the Federal LCA Commons.
+
+      The intended provider for this process is "Sawn lumber, hardwood; planed, kiln dried, packaged; at planer mill". Northeast/north central = 50.5% of production. Southeast/south central = 49.5% of production (Luppold and Bumgardner 2008)
+    sources:  # existing Commons sources: repo -> UUIDs
+      USLCI: ['672452db-aa76-4c8a-9aef-1f43b464243d']  # Luppold and Bumgardner 2008
+    providers:
+      - uuid: 8f0b0f62-57dc-4e56-be96-c7ec1566f928
+        share: 0.505
+        comment: Northeast/North central region
+      - uuid: 9cc96d01-38f5-4a5e-80bb-992d987866e1
+        share: 0.495
+        comment: Southeast region. Proxy for Southeast and south central regions.
 
 # Powertrain CSV columns -> labels (no acronyms in process/product names)
 powertrains:
@@ -159,8 +189,8 @@ DQI:
     Technological correlation:
       score: 4
       description: >
-        Material production proxies (including weak proxies such as wood fuel
-        for structural wood or cotton paper), Class-to-haul bridging for Phase B,
+        Material production proxies (including planed hardwood lumber for
+        unspecified wood), Class-to-haul bridging for Phase B,
         battery material mapping (NMC622 cathode, anode graphite, electrolyte,
         and thermal insulation as CUTOFF or incomplete proxies), and missing
         fluids and tire replacements.

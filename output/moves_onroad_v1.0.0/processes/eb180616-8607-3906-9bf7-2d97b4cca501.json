@@ -866,15 +866,15 @@
       "amount": 4.2332774856619626e-08,
       "defaultProvider": {
         "@type": "Process",
-        "@id": "57e74301-747e-3b8c-9bd9-7b7ec19f9591"
+        "@id": "f86091b9-e56a-38a1-9614-76aee7fea2ca"
       },
       "description": "vehicle materials",
       "dqEntry": "(4;2;2;3;4)",
       "flow": {
         "@type": "Flow",
-        "@id": "f82ace5e-9835-3d04-9080-41b97a900ba8",
+        "@id": "4dec76c1-75d4-3dd8-a043-0156e9625238",
         "category": "Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Manufacturing",
-        "name": "Heavy-duty truck; Class 8 sleeper cab, internal combustion engine, vehicle materials"
+        "name": "Heavy-duty truck materials; Class 8 sleeper cab, internal combustion engine"
       },
       "flowProperty": {
         "@type": "FlowProperty",
@@ -896,7 +896,7 @@
   "lastInternalId": 36,
   "name": "Transport, combination truck; long-haul; diesel powered; East North Central",
   "processDocumentation": {
-    "completenessDescription": "Included in the inventory are emissions from operations (i.e., tailpipe exhaust) as well as idling and truck hotelling (both extended engine idling and auxiliary power unit use). Particulate matter from brake and tire wear is also included. Evaporative emissions while the vehicle is soaking (engine off) are not included. The vehicle body is included as an input of the Heavy-duty truck; Class 8 sleeper cab, internal combustion engine, vehicle materials process, amortized over the vehicle's lifetime distance and average payload; see that process for the scope of the vehicle materials inventory. Roads and other infrastructure are not included in this dataset.",
+    "completenessDescription": "Included in the inventory are emissions from operations (i.e., tailpipe exhaust) as well as idling and truck hotelling (both extended engine idling and auxiliary power unit use). Particulate matter from brake and tire wear is also included. Evaporative emissions while the vehicle is soaking (engine off) are not included. The vehicle body is included as an input of the Heavy-duty truck materials; Class 8 sleeper cab, internal combustion engine process, amortized over the vehicle's lifetime distance and average payload; see that process for the scope of the vehicle materials inventory. Roads and other infrastructure are not included in this dataset.",
     "creationDate": "2025-03-27T03:04:31Z",
     "dataCollectionDescription": "MOVES runs were performed using MOVES4.0.1 in 2024.",
     "dataDocumentor": {

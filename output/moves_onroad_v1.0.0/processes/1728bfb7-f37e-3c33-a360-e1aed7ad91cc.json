@@ -866,15 +866,15 @@
       "amount": 4.2332774856619626e-08,
       "defaultProvider": {
         "@type": "Process",
-        "@id": "f4c959bd-981d-38ad-9b75-8f37adf0a9a3"
+        "@id": "9d20836e-1d1e-3d36-a8e5-2d768e948fe9"
       },
       "description": "vehicle materials",
       "dqEntry": "(4;2;2;3;4)",
       "flow": {
         "@type": "Flow",
-        "@id": "1a08949d-88bc-3bc3-8274-070f1528ec98",
+        "@id": "a29099ad-e8b6-3bc6-8853-5f4163712e72",
         "category": "Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Manufacturing",
-        "name": "Heavy-duty truck; Class 8 day cab, internal combustion engine, vehicle materials"
+        "name": "Heavy-duty truck materials; Class 8 day cab, internal combustion engine"
       },
       "flowProperty": {
         "@type": "FlowProperty",
@@ -896,7 +896,7 @@
   "lastInternalId": 36,
   "name": "Transport, combination truck; compressed natural gas powered; West",
   "processDocumentation": {
-    "completenessDescription": "Included in the inventory are emissions from operations (i.e., tailpipe exhaust) as well as idling and truck hotelling (both extended engine idling and auxiliary power unit use). Particulate matter from brake and tire wear is also included. Evaporative emissions while the vehicle is soaking (engine off) are not included. The vehicle body is included as an input of the Heavy-duty truck; Class 8 day cab, internal combustion engine, vehicle materials process, amortized over the vehicle's lifetime distance and average payload; see that process for the scope of the vehicle materials inventory. Roads and other infrastructure are not included in this dataset.",
+    "completenessDescription": "Included in the inventory are emissions from operations (i.e., tailpipe exhaust) as well as idling and truck hotelling (both extended engine idling and auxiliary power unit use). Particulate matter from brake and tire wear is also included. Evaporative emissions while the vehicle is soaking (engine off) are not included. The vehicle body is included as an input of the Heavy-duty truck materials; Class 8 day cab, internal combustion engine process, amortized over the vehicle's lifetime distance and average payload; see that process for the scope of the vehicle materials inventory. Roads and other infrastructure are not included in this dataset.",
     "creationDate": "2025-03-27T03:04:31Z",
     "dataCollectionDescription": "MOVES runs were performed using MOVES4.0.1 in 2024.",
     "dataDocumentor": {

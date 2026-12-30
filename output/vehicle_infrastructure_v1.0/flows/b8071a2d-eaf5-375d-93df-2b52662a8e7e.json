@@ -1,0 +1,21 @@
+{
+  "@type": "Flow",
+  "@id": "b8071a2d-eaf5-375d-93df-2b52662a8e7e",
+  "category": "Technosphere flows / CUTOFF Flows",
+  "description": "CUTOFF flow",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-12-30T12:00:00Z",
+  "name": "Surfaced dried lumber; hardwood; at planer mill",
+  "version": "01.00.000"
+}

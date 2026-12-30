@@ -13,9 +13,11 @@ so we explode locally and pass synthetic map keys.
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import numpy as np
+import olca_schema as olca
 import pandas as pd
 import yaml
 from esupy.util import make_uuid
@@ -285,6 +287,15 @@ tech_map["SourceFlowName"] = tech_map["MapKey"]
 for col in ("TargetRepoName", "TargetFlowUUID", "Provider", "ProviderUUID"):
     tech_map[col] = tech_map[col].replace("", np.nan)
 
+# Bridge rows are resolved by UUID and built locally, because flcac-utils
+# bridges use a different naming style and allow only one provider per bridge.
+bridge_rows = tech_map.loc[tech_map["Bridge"]]
+tech_map = tech_map.loc[~tech_map["Bridge"]].copy()
+bridge_cfg = inputs.get("Bridges", {})
+missing_bridges = sorted(set(bridge_rows["BridgeFlowName"]) - set(bridge_cfg))
+if missing_bridges:
+    raise KeyError(f"BridgeFlowName not in vehicle_infra_inputs.yaml: {missing_bridges}")
+
 # flcac-utils resolves Commons flows by name only; duplicate names (e.g. GFRP
 # manufacturing vs waste) need TargetFlowUUID. Clear Provider during prepare so
 # the provider check doesn't run against the wrong name-resolved UUID, then
@@ -310,6 +321,9 @@ mat_dict, flow_objs, provider_dict = prepare_tech_flow_mappings(
 
 extra_providers: dict[str, list[str]] = {}
 flow_by_uuid: dict[tuple[str, str], object] = {}
+# ProviderUUID wins over the name lookup, which is ambiguous for same-named
+# processes (e.g. the two "Aluminum; primary ingot; at plant" processes).
+provider_by_uuid: dict[str, object] = {}
 for _, row in saved_uuid_rows.iterrows():
     key = row["SourceFlowName"]
     if key not in mat_dict:
@@ -328,6 +342,16 @@ for _, row in saved_uuid_rows.iterrows():
     pname = row["Provider"]
     if pd.isna(pname) or not str(pname).strip():
         continue
+    pwant = "" if pd.isna(row["ProviderUUID"]) else norm_uuid(row["ProviderUUID"])
+    if pwant:
+        if pwant not in provider_by_uuid:
+            provider_by_uuid[pwant] = get_single_object(
+                row["TargetRepoName"], "PROCESS", pwant, auth=auth
+            )
+        # Key by UUID so same-named providers stay distinct
+        provider_dict[pwant] = provider_by_uuid[pwant]
+        mat_dict[key]["provider"] = pwant
+        continue
     mat_dict[key]["provider"] = pname
     if pname not in provider_dict:
         extra_providers.setdefault(row["TargetRepoName"], []).append(pname)
@@ -343,7 +367,7 @@ for _, row in saved_uuid_rows.iterrows():
     if key not in mat_dict or pd.isna(pname) or not str(pname).strip():
         continue
     tid = mat_dict[key].get("id")
-    proc = provider_dict.get(pname)
+    proc = provider_dict.get(mat_dict[key]["provider"])
     if not tid or proc is None:
         continue
     assert_provider_supplies_target_flow(
@@ -354,7 +378,72 @@ for _, row in saved_uuid_rows.iterrows():
         source_flow_name=key,
     )
 
+#%% New bridge processes
+
+bridge_exchanges = []
+bridge_flow_ids = set()
+for _, row in bridge_rows.iterrows():
+    bname = row["BridgeFlowName"]
+    cfg = bridge_cfg[bname]
+    repo = row["TargetRepoName"]
+    fid = make_uuid(bname, CUTOFF_CONTEXT)
+    pid = make_uuid(cfg["ProcessName"])
+    mat_dict[row["SourceFlowName"]] = {
+        "BRIDGE": False,  # link vehicle exchanges directly to the local bridge
+        "name": bname,
+        "id": fid,
+        "provider": cfg["ProcessName"],
+        "conversion": row["ConversionFactor"],
+        "unit": row["TargetUnit"],
+    }
+    provider_dict[cfg["ProcessName"]] = olca.Process(id=pid)
+    bridge_flow_ids.add(fid)
+    if any(e["ProcessID"] == pid for e in bridge_exchanges):
+        continue
+
+    tid = norm_uuid(row["TargetFlowUUID"])
+    ext_flow = get_single_object(repo, "FLOW", tid, auth=auth)
+    ext_flow.tags = [repo]
+    flow_objs[row["TargetFlowName"]] = ext_flow
+    if abs(sum(p["share"] for p in cfg["providers"]) - 1.0) > 1e-9:
+        raise ValueError(f"Bridge provider shares must sum to 1: {bname}")
+
+    base = {
+        "ProcessID": pid,
+        "ProcessName": cfg["ProcessName"],
+        "ProcessCategory": cfg["ProcessCategory"],
+        "FlowType": "PRODUCT_FLOW",
+        "unit": row["TargetUnit"],
+        "bridge_flow": bname,
+    }
+    bridge_exchanges.append(
+        {**base, "FlowUUID": fid, "FlowName": bname, "Context": CUTOFF_CONTEXT,
+         "amount": 1.0, "IsInput": False, "reference": True, "description": ""}
+    )
+    for prov in cfg["providers"]:
+        assert_provider_supplies_target_flow(
+            get_single_object(repo, "PROCESS", prov["uuid"], auth=auth),
+            tid,
+            provider_name=prov["uuid"],
+            target_flow_name=row["TargetFlowName"],
+            source_flow_name=bname,
+        )
+        bridge_exchanges.append(
+            {**base, "FlowUUID": tid, "FlowName": ext_flow.name,
+             "Context": ext_flow.category, "amount": float(prov["share"]),
+             "IsInput": True, "reference": False,
+             "description": json.dumps(
+                 {"comment": prov.get("comment", ""),
+                  "defaultProvider.@id": prov["uuid"]}
+             )}
+        )
+df_bridge = pd.DataFrame(bridge_exchanges)
+
 df_olca = apply_tech_flow_mapping(df_tech, mat_dict, flow_objs, provider_dict)
+df_olca["default_provider_process"] = df_olca["default_provider_process"].replace(
+    {k: v.name for k, v in provider_by_uuid.items()}
+)
+df_olca.loc[df_olca["FlowUUID"].isin(bridge_flow_ids), "Context"] = CUTOFF_CONTEXT
 
 # New CUTOFF flows: no Commons UUID/provider → assign UUID + CUTOFF context
 cutoff_mask = (
@@ -403,7 +492,8 @@ from flcac_utils.util import (
     generate_locations_from_exchange_df,
 )
 
-flows, new_flows = build_flow_dict(df_olca)
+# Include bridge rows so the external flow is written with its flow properties
+flows, new_flows = build_flow_dict(pd.concat([df_olca, df_bridge], ignore_index=True))
 api_flows = {flow.id: flow for k, flow in flow_objs.items()}
 flows.update(api_flows)
 
@@ -412,13 +502,16 @@ for fid in new_flows:
     if flow is None:
         continue
     cat = getattr(flow, "category", "") or ""
-    if "CUTOFF" in cat:
+    if fid in bridge_flow_ids:
+        flow.description = "CUTOFF flow"  # wording used by existing USFS bridges
+    elif "CUTOFF" in cat:
         flow.description = "CUTOFF"
 
 n_cutoff_flows = sum(
     1
     for fid in new_flows
     if flows.get(fid) is not None
+    and fid not in bridge_flow_ids
     and "CUTOFF" in (getattr(flows[fid], "category", "") or "")
 )
 print(f"New CUTOFF product flows written: {n_cutoff_flows}")
@@ -500,12 +593,39 @@ for vc_label, vc_cfg in vehicle_classes.items():
             )
         )
 
+bridge_processes = {}
+if not df_bridge.empty:
+    validate_exchange_data(df_bridge)
+    bridge_actors, bridge_actor_objs = extract_actors_from_process_meta(
+        dict(inputs["BridgeActors"])
+    )
+    actor_objs.update(bridge_actor_objs)
+    for bname, _b in df_bridge.groupby("bridge_flow"):
+        cfg = bridge_cfg[bname]
+        src_names = []
+        for repo, sids in cfg.get("sources", {}).items():
+            for sid in sids:
+                src = get_single_object(repo, "SOURCE", sid, auth=auth)
+                source_objs[src.name] = src
+                src_names.append(src.name)
+        bridge_processes.update(
+            build_process_dict(
+                _b,
+                flows,
+                meta={**bridge_actors, "description": cfg["description"],
+                      "sources": src_names},
+                source_objs=source_objs,
+                actor_objs=actor_objs,
+            )
+        )
+
 stub = "vehicle_infrastructure_v1.0"
 write_objects(
     stub,
     flows,
     new_flows,
     processes,
+    bridge_processes,
     source_objs,
     actor_objs,
     dq_objs,
@@ -517,5 +637,5 @@ extract_latest_zip(
     parent_path,
     output_folder_name=Path("output") / stub,
 )
-print(f"Wrote {stub}: {len(processes)} processes")
+print(f"Wrote {stub}: {len(processes)} processes, {len(bridge_processes)} bridge(s)")
 print("Done.")

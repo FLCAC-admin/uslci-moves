@@ -194,15 +194,15 @@
       "amount": 4.2332774856619626e-08,
       "defaultProvider": {
         "@type": "Process",
-        "@id": "4835edbf-1926-333f-a891-5ab0052d55b4"
+        "@id": "14917449-1f83-3bf7-b9c6-7fd11da90605"
       },
       "description": "vehicle materials",
       "dqEntry": "(4;2;2;3;4)",
       "flow": {
         "@type": "Flow",
-        "@id": "308c10e4-be3f-34b7-bfac-56843274a53b",
+        "@id": "6f5f99ba-7fb9-3e00-a4e4-f80f03dbc933",
         "category": "Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Manufacturing",
-        "name": "Heavy-duty truck; Class 8 day cab, battery electric, vehicle materials"
+        "name": "Heavy-duty truck materials; Class 8 day cab, battery electric"
       },
       "flowProperty": {
         "@type": "FlowProperty",
@@ -224,7 +224,7 @@
   "lastInternalId": 8,
   "name": "Transport, combination truck; electricity powered; Central",
   "processDocumentation": {
-    "completenessDescription": "Included in the inventory are emissions from operations (i.e., tailpipe exhaust) as well as idling and truck hotelling (both extended engine idling and auxiliary power unit use). Particulate matter from brake and tire wear is also included. Evaporative emissions while the vehicle is soaking (engine off) are not included. The vehicle body is included as an input of the Heavy-duty truck; Class 8 day cab, battery electric, vehicle materials process, amortized over the vehicle's lifetime distance and average payload; see that process for the scope of the vehicle materials inventory. Roads and other infrastructure are not included in this dataset.",
+    "completenessDescription": "Included in the inventory are emissions from operations (i.e., tailpipe exhaust) as well as idling and truck hotelling (both extended engine idling and auxiliary power unit use). Particulate matter from brake and tire wear is also included. Evaporative emissions while the vehicle is soaking (engine off) are not included. The vehicle body is included as an input of the Heavy-duty truck materials; Class 8 day cab, battery electric process, amortized over the vehicle's lifetime distance and average payload; see that process for the scope of the vehicle materials inventory. Roads and other infrastructure are not included in this dataset.",
     "creationDate": "2025-03-27T03:04:31Z",
     "dataCollectionDescription": "MOVES runs were performed using MOVES4.0.1 in 2024.",
     "dataDocumentor": {
