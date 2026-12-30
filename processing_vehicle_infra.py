@@ -1,12 +1,14 @@
 """
-Build Commons-ready JSON-LD for GREET MHDV vehicle-materials processes.
+Build Commons-ready JSON-LD for Iyer et al. (2021) MHDV vehicle-materials processes.
 
-One zip for all vehicle classes; all GREET powertrains per class.
+One zip for all vehicle classes; all powertrains per class.
 Phase A is the sole writer of infra product flows and manufacturing processes.
 
-Composite / each-of GREET rows are split via multi-row tech-flow mapping
-(ConversionFactors sum to 1 per SourceFlowName). apply_tech_flow_mapping is
-still 1:1 on SourceFlowName, so we explode locally and pass synthetic map keys.
+Vehicle BoM (Tables 17-19 x 23-25) is concatenated with Li-ion
+(NMC622) and Pb-acid battery BoM (Tables 36-49). Composite / each-of
+rows are split via multi-row tech-flow mapping (ConversionFactors sum to 1
+per SourceFlowName). apply_tech_flow_mapping is still 1:1 on SourceFlowName,
+so we explode locally and pass synthetic map keys.
 """
 
 from __future__ import annotations
@@ -31,7 +33,8 @@ with open(data_path / "vehicle_infra_inputs.yaml", encoding="utf-8") as f:
 with open(data_path / "vehicle_infra_process_metadata.yaml", encoding="utf-8") as f:
     process_meta_template = yaml.safe_load(f)
 
-inv = pd.read_csv(data_path / "greet_mhdv_vehicle_materials.csv")
+inv_vehicle = pd.read_csv(data_path / "greet_mhdv_vehicle_materials.csv")
+inv_battery = pd.read_csv(data_path / "greet_mhdv_battery_materials.csv")
 map_df = pd.read_csv(data_path / "vehicle_infra_tech_flow_mapping.csv")
 
 LB_TO_KG = float(inputs["LB_TO_KG"])
@@ -39,6 +42,90 @@ MI_TO_KM = float(inputs["MI_TO_KM"])
 CUTOFF_CONTEXT = inputs["CUTOFF_CONTEXT"]
 powertrain_cols = list(inputs["powertrains"].keys())
 vehicle_classes = inputs["vehicle_classes"]
+
+
+def coerce_powertrain_amounts(df: pd.DataFrame, cols: list[str]) -> pd.DataFrame:
+    """Treat blank / N/A battery cells as 0 lb; fail on other non-numeric values."""
+    out = df.copy()
+    for col in cols:
+        raw = out[col]
+        if raw.dtype == object:
+            cleaned = (
+                raw.astype(str)
+                .str.strip()
+                .replace(
+                    {
+                        "": "0",
+                        "N/A": "0",
+                        "n/a": "0",
+                        "NA": "0",
+                        "nan": "0",
+                        "None": "0",
+                    }
+                )
+            )
+        else:
+            cleaned = raw
+        numeric = pd.to_numeric(cleaned, errors="coerce")
+        bad = numeric.isna() & pd.notna(raw) & (raw.astype(str).str.strip() != "")
+        if bad.any():
+            raise ValueError(
+                f"Non-numeric {col} amounts:\n"
+                + out.loc[bad, ["vehicle_class", "component", "material", col]].to_string(
+                    index=False
+                )
+            )
+        out[col] = numeric.fillna(0.0)
+    return out
+
+
+def check_battery_pack_masses(batt: pd.DataFrame) -> None:
+    """Compare battery component sums to Iyer et al. (2021) Tables 47-49 pack weights."""
+    tables = inputs["battery_pack_mass_lb"]
+    tol = inputs["battery_pack_mass_tolerance_lb"]
+    component_key = {
+        "Li-ion traction battery": "li_ion",
+        "Pb-acid battery": "pb_acid",
+    }
+    errors = []
+    print("Battery pack-mass checks vs Iyer et al. (2021) Tables 47-49 (lb):")
+    for component, key in component_key.items():
+        sub = batt.loc[batt["component"] == component]
+        if sub.empty:
+            raise ValueError(f"battery inventory missing component {component!r}")
+        expected_classes = set(tables[key])
+        got_classes = set(sub["vehicle_class"])
+        if got_classes != expected_classes:
+            raise ValueError(
+                f"{component} classes {sorted(got_classes)} != "
+                f"table classes {sorted(expected_classes)}"
+            )
+        limit = float(tol[key])
+        for vc, g in sub.groupby("vehicle_class", sort=False):
+            for pt in powertrain_cols:
+                got = float(g[pt].sum())
+                exp = float(tables[key][vc][pt])
+                delta = got - exp
+                print(
+                    f"  {component} / {vc} / {pt}: "
+                    f"inventory={got:.4f} table={exp:g} delta={delta:+.4f}"
+                )
+                if abs(delta) > limit:
+                    errors.append(
+                        f"{component} / {vc} / {pt}: "
+                        f"|{delta:.4f}| lb > {limit:g} lb tolerance"
+                    )
+    if errors:
+        raise ValueError(
+            "Battery pack-mass acceptance failed:\n" + "\n".join(errors)
+        )
+
+
+inv_vehicle = coerce_powertrain_amounts(inv_vehicle, powertrain_cols)
+inv_battery = coerce_powertrain_amounts(inv_battery, powertrain_cols)
+check_battery_pack_masses(inv_battery)
+
+inv = pd.concat([inv_vehicle, inv_battery], ignore_index=True)
 
 missing_classes = sorted(set(inv["vehicle_class"]) - set(vehicle_classes))
 if missing_classes:
@@ -90,7 +177,9 @@ df = pd.concat(long_rows, ignore_index=True)
 mapped_names = set(map_df["SourceFlowName"])
 unmapped = sorted(set(df["material"]) - mapped_names)
 if unmapped:
-    print("WARNING: inventory materials with no mapping rows:", unmapped)
+    raise ValueError(
+        "Inventory materials with no mapping rows: " + ", ".join(unmapped)
+    )
 
 # Explode: one inventory row × N mapping rows (factors applied later by
 # apply_tech_flow_mapping via ConversionFactor — do not multiply here).
@@ -151,7 +240,7 @@ df_tech = (
         reference=False,
         unit="kg",
         description=lambda x: x["component"],
-        # Synthetic key for apply_tech_flow_mapping (not the GREET material string)
+        # Synthetic key for apply_tech_flow_mapping (not the source material string)
         name=lambda x: x["MapKey"],
         Context="",
         location="US",
