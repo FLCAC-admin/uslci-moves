@@ -1,6 +1,6 @@
 {
   "@type": "Flow",
-  "@id": "47f82932-48d7-38d9-9cd1-e4a7b77a735f",
+  "@id": "d1940a7c-9f2e-3eef-84f7-9ef2d4442d29",
   "cas": "NaN",
   "category": "Technosphere flows/CUTOFF Flows",
   "description": "CUTOFF",
@@ -20,7 +20,7 @@
   "flowType": "PRODUCT_FLOW",
   "formula": "NaN",
   "isInfrastructureFlow": false,
-  "lastChange": "2026-03-10T01:23:04Z",
-  "name": "Textile; woven cotton; at plant",
+  "lastChange": "2026-03-10T01:23:03Z",
+  "name": "Electronic component; unspecified; at plant",
   "version": "00.00.005"
 }

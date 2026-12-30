@@ -1,0 +1,21 @@
+{
+  "@type": "Flow",
+  "@id": "c03bce90-5934-3c3c-b53d-48cc2c1e53a9",
+  "category": "Technosphere flows / CUTOFF Flows",
+  "description": "CUTOFF",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-12-30T12:00:00Z",
+  "name": "NMC622 cathode active material; at plant",
+  "version": "01.00.000"
+}

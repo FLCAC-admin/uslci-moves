@@ -1,8 +1,9 @@
 {
   "@type": "Flow",
-  "@id": "c844cc1b-a952-41a6-8771-da8f4b24443a",
-  "category": "Technosphere flows/56: Administrative and Support and Waste Management and Remediation Services/5622: Waste Treatment and Disposal",
-  "description": "",
+  "@id": "cf664357-4ed1-38fc-a13c-1d6e2450acd4",
+  "cas": "NaN",
+  "category": "Technosphere flows/CUTOFF Flows",
+  "description": "CUTOFF",
   "flowProperties": [
     {
       "conversionFactor": 1.0,
@@ -16,9 +17,10 @@
       "isRefFlowProperty": true
     }
   ],
-  "flowType": "WASTE_FLOW",
+  "flowType": "PRODUCT_FLOW",
+  "formula": "NaN",
   "isInfrastructureFlow": false,
-  "lastChange": "2026-03-17T18:03:59.209Z",
-  "name": "Glass fiber, reinforced polymer",
-  "version": "00.00.002"
+  "lastChange": "2026-03-10T01:23:04Z",
+  "name": "Lead; at regional storage",
+  "version": "00.00.005"
 }

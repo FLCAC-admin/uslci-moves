@@ -1,7 +1,9 @@
 {
   "@type": "Flow",
-  "@id": "2e7706cd-84b3-31f9-8b21-dc4979497c6f",
-  "category": "Technosphere flows/31-33: Manufacturing/3271: Clay Product and Refractory Manufacturing",
+  "@id": "73359adb-92af-3f71-abd4-6a1d69f1a533",
+  "cas": "NaN",
+  "category": "Technosphere flows/CUTOFF Flows",
+  "description": "CUTOFF",
   "flowProperties": [
     {
       "conversionFactor": 1.0,
@@ -16,8 +18,9 @@
     }
   ],
   "flowType": "PRODUCT_FLOW",
+  "formula": "NaN",
   "isInfrastructureFlow": false,
-  "lastChange": "2026-03-10T01:22:55Z",
-  "name": "Ceramic tiles; at regional storage",
-  "version": "00.00.004"
+  "lastChange": "2026-03-10T01:23:05Z",
+  "name": "Polyphenylene sulfide; at plant",
+  "version": "00.00.005"
 }
