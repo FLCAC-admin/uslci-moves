@@ -30,6 +30,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 1,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -53,6 +54,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 2,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -76,6 +78,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 3,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -99,6 +102,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 4,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -122,6 +126,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 5,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -145,6 +150,31 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 6,
+      "isAvoidedProduct": false,
+      "isInput": false,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.09052066779345257,
+      "description": "",
+      "dqEntry": "(3;1;1;1;1)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "b6f010fb-a764-3063-af2d-bcb8309a97b7",
+        "name": "Carbon dioxide"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 7,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -168,6 +198,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 8,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -191,6 +222,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 9,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -214,6 +246,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 10,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -237,6 +270,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 11,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -260,6 +294,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 12,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -283,6 +318,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 13,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -306,6 +342,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 14,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -329,6 +366,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 15,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -352,6 +390,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 16,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -375,6 +414,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 17,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -398,6 +438,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 18,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -421,6 +462,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 19,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -444,6 +486,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 20,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -467,6 +510,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 21,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -490,6 +534,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 22,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -513,6 +558,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 23,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -536,6 +582,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 24,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -559,6 +606,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 25,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -582,6 +630,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 26,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -605,6 +654,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 27,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -628,6 +678,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 28,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -651,6 +702,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 29,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -674,6 +726,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 30,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -697,6 +750,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 31,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -720,6 +774,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
+      "internalId": 32,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -748,6 +803,7 @@
         "@id": "f6811440-ee37-11de-8a39-0800200c9a66",
         "name": "Energy"
       },
+      "internalId": 33,
       "isAvoidedProduct": false,
       "isInput": true,
       "isQuantitativeReference": false,
@@ -771,52 +827,7 @@
         "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
         "name": "Mass"
       },
-      "isAvoidedProduct": false,
-      "isInput": false,
-      "isQuantitativeReference": false,
-      "unit": {
-        "@type": "Unit",
-        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
-        "name": "kg"
-      }
-    },
-    {
-      "amount": 0.09052066779345257,
-      "description": "",
-      "dqEntry": "(3;1;1;1;1)",
-      "flow": {
-        "@type": "Flow",
-        "@id": "b6f010fb-a764-3063-af2d-bcb8309a97b7",
-        "name": "Carbon dioxide"
-      },
-      "flowProperty": {
-        "@type": "FlowProperty",
-        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
-        "name": "Mass"
-      },
-      "isAvoidedProduct": false,
-      "isInput": false,
-      "isQuantitativeReference": false,
-      "unit": {
-        "@type": "Unit",
-        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
-        "name": "kg"
-      }
-    },
-    {
-      "amount": 0.0057779149655395315,
-      "description": "",
-      "dqEntry": "(3;1;1;1;1)",
-      "flow": {
-        "@type": "Flow",
-        "@id": "ab6fe427-b217-3249-9f99-398bdb85cce0",
-        "name": "Carbon dioxide, biogenic"
-      },
-      "flowProperty": {
-        "@type": "FlowProperty",
-        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
-        "name": "Mass"
-      },
+      "internalId": 34,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": false,
@@ -834,13 +845,14 @@
         "@type": "Flow",
         "@id": "9f52f8d9-5c7c-3d35-a912-376b70769a26",
         "category": "Technosphere Flows / 48-49: Transportation and Warehousing / 4841: General Freight Trucking",
-        "name": "Transport, single unit truck, long-haul, gasoline powered"
+        "name": "Transport; single unit truck, long-haul; gasoline powered"
       },
       "flowProperty": {
         "@type": "FlowProperty",
         "@id": "838aaa20-0117-11db-92e3-0800200c9a66",
         "name": "Goods transport (mass*distance)"
       },
+      "internalId": 35,
       "isAvoidedProduct": false,
       "isInput": false,
       "isQuantitativeReference": true,
@@ -849,13 +861,38 @@
         "@id": "0dea4ed8-bb6b-4049-b2b4-b2c413ef2180",
         "name": "t*km"
       }
+    },
+    {
+      "amount": 0.0057779149655395315,
+      "description": "",
+      "dqEntry": "(3;1;1;1;1)",
+      "flow": {
+        "@type": "Flow",
+        "@id": "ab6fe427-b217-3249-9f99-398bdb85cce0",
+        "name": "Carbon dioxide, biogenic"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 36,
+      "isAvoidedProduct": false,
+      "isInput": false,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
     }
   ],
-  "lastChange": "2026-10-31T12:00:00Z",
-  "name": "Transport, single unit truck, long-haul, gasoline powered, Northwest",
+  "lastChange": "2026-12-30T12:00:00Z",
+  "lastInternalId": 36,
+  "name": "Transport, single unit truck; long-haul; gasoline powered; Northwest",
   "processDocumentation": {
     "completenessDescription": "Included in the inventory are emissions from operations (i.e., tailpipe exhaust) as well as idling and truck hotelling (both extended engine idling and auxiliary power unit use). Particulate matter from brake and tire wear is also included. Evaporative emissions while the vehicle is soaking (engine off) are not included. Manufacturing of vehicles, roads, and other infrastructure are not included in this dataset.",
-    "creationDate": "2026-10-30T12:00:00",
+    "creationDate": "2025-03-27T03:04:33Z",
     "dataCollectionDescription": "MOVES runs were performed using MOVES4.0.1 in 2024.",
     "dataDocumentor": {
       "@type": "Actor",
@@ -870,7 +907,7 @@
       "name": "ERG"
     },
     "dataSelectionDescription": "MOVES runs were performed at the default settings at the state level.",
-    "dataTreatmentDescription": "MOVES combines in-use emission rates and detailed fleet populations and activity, frequently in the form of vehicle miles or kilometers traveled, to calculate inventories.\nAverage payload estimates are required to calculate LCI data per unit of good transported. The average payloads by MOVES source type were estimated from the 2002 Vehicle Inventory and Use Survey conducted by the US Census Bureau and 2012 and 2017 Freight Analysis Framework (FAF) statistics collected by the Federal Highway Administration.\nThe mean of the average reported payloads across 2002, 2012, and 2017 are used.  The distance-weighted payload in US short tons as applied for single unit trucks is 6.94 tons.\nMOVES Atmospheric CO2 is gross (total fuel carbon): energy x carbon content x oxidation fraction x 44/12, with no fossil/biogenic adjustment in that equation. After FEDEFL mapping, Atmospheric CO2 is split using fuel fossilFraction shares: Gasoline 0.94 fossil / 0.06 biogenic (Table 8-2 E10/E15); E85 0.26 / 0.74 (Table 8-2 subtype 51); onroad Diesel 0.966 / 0.034 from the 2011+ national-average B3.4 biodiesel blend in fuel supply \u00c2\u00a77.1; CNG remains fully fossil.",
+    "dataTreatmentDescription": "MOVES combines in-use emission rates and detailed fleet populations and activity, frequently in the form of vehicle miles or kilometers traveled, to calculate inventories.\nAverage payload estimates are required to calculate LCI data per unit of good transported. The average payloads by MOVES source type were estimated from the 2002 Vehicle Inventory and Use Survey conducted by the US Census Bureau and 2012 and 2017 Freight Analysis Framework (FAF) statistics collected by the Federal Highway Administration.\nThe mean of the average reported payloads across 2002, 2012, and 2017 are used.  The distance-weighted payload in US short tons as applied for single unit trucks is 6.94 tons.\nMOVES Atmospheric CO2 is gross (total fuel carbon): energy x carbon content x oxidation fraction x 44/12, with no fossil/biogenic adjustment in that equation. After FEDEFL mapping, Atmospheric CO2 is split using fuel fossilFraction shares: Gasoline 0.94 fossil / 0.06 biogenic (Table 8-2 E10/E15); E85 0.26 / 0.74 (Table 8-2 subtype 51); onroad Diesel 0.966 / 0.034 from the 2011+ national-average B3.4 biodiesel blend in fuel supply \u00a77.1; CNG remains fully fossil.",
     "geographyDescription": "This process represents emissions from vehicles operating in the following U.S. states: ID, OR, WA.",
     "inventoryMethodDescription": "Not applicable.",
     "modelingConstantsDescription": "Not applicable.",
@@ -905,12 +942,12 @@
         "name": "FHWA (2020) Freight Analysis Framework"
       }
     ],
-    "technologyDescription": "FHWA's vehicle classification specifies that single unit trucks are singleframe trucks with a gross vehicle weight rating of greater than 10,000 pounds or with two axles and at least six tires\u00e2\u20ac\u201dcolloquially known as \"dualies\". The single unit truck vehicle category is quite diverse, including (but not limited to) delivery, box, flatbed, cement mixers, and tow trucks, among other body styles and vocations. This source type includes all single unit trucks that are not refuse trucks or motor homes, which travel more than 200 miles a day.",
+    "technologyDescription": "FHWA's vehicle classification specifies that single unit trucks are singleframe trucks with a gross vehicle weight rating of greater than 10,000 pounds or with two axles and at least six tires\u2014colloquially known as \"dualies\". The single unit truck vehicle category is quite diverse, including (but not limited to) delivery, box, flatbed, cement mixers, and tow trucks, among other body styles and vocations. This source type includes all single unit trucks that are not refuse trucks or motor homes, which travel more than 200 miles a day.",
     "timeDescription": "This process reflects the vehicle fleet as estimated in 2024. MOVES calculates an age distribution by vehicle type, where age is defined as the difference between a vehicle's model year and the year of analysis. MOVES employs a number of different age dependent factors, including deterioration of engine and emission after-treatment technology due to tampering and mal-maintenance, vehicle scrappage and fleet turnover and mileage accumulation over the lifetime of the vehicle.",
     "useAdvice": "This process is intended to connect to fuel supply processes in the USLCI or electricity from the U.S. Electricity Baseline.",
     "validFrom": "2024-01-01T00:00:00",
     "validUntil": "2024-12-31T00:00:00"
   },
   "processType": "UNIT_PROCESS",
-  "version": "01.00.000"
+  "version": "01.01.000"
 }

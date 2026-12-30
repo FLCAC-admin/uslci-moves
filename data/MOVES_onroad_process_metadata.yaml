@@ -200,7 +200,7 @@ data_documentor:
 publication: 
     flcac_moves_onroad: 'ERG (2025) MOVES onroad v1.0'
 
-# creation_date: # Turn off to assign automatically
+# creation_date: assigned per process from on_road_uuids.csv; new processes get today's date
 
 restrictions_description: >
     These U.S. LCI Database Project data ("Data") are provided by the National Renewable Energy Laboratory ("NREL"), operated by the Alliance for Sustainable Energy, LLC ("Alliance") for the US Department of Energy ("DOE") under Contract No. DE-AC36-08GO28308. The United States Government (the "Government") retains and the user acknowledges that the Government retains a non-exclusive, paid-up, irrevocable, worldwide license to publish or reproduce the published form of these data, or allow others to do so, for Government purposes.

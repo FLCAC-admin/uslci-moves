@@ -19,5 +19,5 @@ Run [processing_vehicle_infra.py](processing_vehicle_infra.py)
 | Datasets               | Version | flcac-utils | Release        |
 |------------------------|---------|-------------|----------------|
 | Non-road equipment     | v1.1    | v0.4.0      | 2026 Q3, USLCI |
-| On-road Trucking       | v1.0.0  | v0.1.0      | 2025 Q1, USLCI |
-| Vehicle infrastructure | v1.0    |             | draft          |
+| On-road Trucking       | v1.1    | v0.4.0      | 2026 Q4, USLCI |
+| Vehicle infrastructure | v1.0    |             | 2026 Q4, USLCI |
