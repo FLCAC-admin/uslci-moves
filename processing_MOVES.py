@@ -406,4 +406,4 @@ from flcac_utils.util import extract_latest_zip
 
 extract_latest_zip(out_path,
                    parent_path,
-                   output_folder_name = Path('output') / 'moves_onroad_v1.0.0')
+                   output_folder_name = Path('output') / 'moves_onroad_v1')
