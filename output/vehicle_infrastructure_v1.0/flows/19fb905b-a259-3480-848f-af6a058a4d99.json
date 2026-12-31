@@ -1,0 +1,26 @@
+{
+  "@type": "Flow",
+  "@id": "19fb905b-a259-3480-848f-af6a058a4d99",
+  "cas": "NaN",
+  "category": "Technosphere flows/CUTOFF Flows",
+  "description": "CUTOFF",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "formula": "NaN",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-03-10T01:23:00Z",
+  "name": "Copper; at regional storage",
+  "version": "00.00.005"
+}

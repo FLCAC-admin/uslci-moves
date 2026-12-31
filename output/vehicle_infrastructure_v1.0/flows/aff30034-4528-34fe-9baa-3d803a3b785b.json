@@ -1,0 +1,26 @@
+{
+  "@type": "Flow",
+  "@id": "aff30034-4528-34fe-9baa-3d803a3b785b",
+  "cas": "NaN",
+  "category": "Technosphere flows/31-33: Manufacturing/3251: Basic Chemical Manufacturing",
+  "description": "",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "formula": "NaN",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-03-10T01:22:53Z",
+  "name": "Polymers; at plant",
+  "version": "00.00.009"
+}

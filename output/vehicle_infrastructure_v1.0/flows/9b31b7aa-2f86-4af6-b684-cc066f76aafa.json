@@ -1,0 +1,24 @@
+{
+  "@type": "Flow",
+  "@id": "9b31b7aa-2f86-4af6-b684-cc066f76aafa",
+  "category": "Technosphere flows/22: Utilities/2213: Water, Sewage and Other Systems",
+  "description": "",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-22da-a746-0800200c9a66",
+        "category": "Technical flow properties",
+        "name": "Volume",
+        "refUnit": "m3"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-03-10T01:22:47Z",
+  "name": "Drinking water treatment; U.S. average treatment",
+  "version": "00.00.002"
+}

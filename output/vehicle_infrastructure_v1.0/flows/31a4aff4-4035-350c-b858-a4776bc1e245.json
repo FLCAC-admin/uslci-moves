@@ -1,0 +1,21 @@
+{
+  "@type": "Flow",
+  "@id": "31a4aff4-4035-350c-b858-a4776bc1e245",
+  "category": "Technosphere flows / CUTOFF Flows",
+  "description": "CUTOFF",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-12-30T12:00:00Z",
+  "name": "Damask fabric; at plant",
+  "version": "01.00.000"
+}

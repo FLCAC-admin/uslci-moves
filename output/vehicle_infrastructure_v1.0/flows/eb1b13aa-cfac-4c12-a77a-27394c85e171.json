@@ -1,0 +1,24 @@
+{
+  "@type": "Flow",
+  "@id": "eb1b13aa-cfac-4c12-a77a-27394c85e171",
+  "category": "Technosphere flows/31-33: Manufacturing/3252: Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",
+  "description": "",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-03-10T01:22:54Z",
+  "name": "Carbon fiber; reinforced polymer; at plant",
+  "version": "00.00.001"
+}

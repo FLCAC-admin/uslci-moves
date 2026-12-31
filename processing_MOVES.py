@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 
 auth = False
+PROCESS_VERSION = "1.1"
 parent_path = Path(__file__).parent
 data_path =  parent_path / 'data'
 
@@ -29,14 +30,14 @@ file = '20241211_flcac_mhd_emission_factors'
 ## Check Teams (Task 3 Transportation Datasets / MOVES) for the latest file
 df_orig = pd.read_csv(data_path / f'{file}.csv', thousands=',')
 
-with open(data_path / "moves_inputs.yaml", "r") as file:
+with open(data_path / "moves_inputs.yaml", "r", encoding='utf-8') as file:
     moves_inputs = yaml.safe_load(file)
 
 SHORT_TON_to_metric_tonne = 0.907185
 energy_flow = moves_inputs['EnergyFlow']
 
 #%%
-with open(data_path / "moves_regions.yaml", "r") as file:
+with open(data_path / "moves_regions.yaml", "r", encoding='utf-8') as file:
     regions = yaml.safe_load(file)
     region_dict = {state: region for region, l in regions.items() for state in l['states']}
     elec_grid = {region: {'Name': v['electricity'],
@@ -129,16 +130,21 @@ def fix_e85(text):
 
 # Grab dataset of exisiting UUIDs for processes and technosphere flows to replace
 # those that already exist on the commons instead of creating new, where possible
-flow_uuids = (pd.read_csv(data_path / 'on_road_uuids.csv')
+on_road_uuids = pd.read_csv(data_path / 'on_road_uuids.csv')
+flow_uuids = (on_road_uuids
               .filter(['FlowName', 'flow_uuid']).drop_duplicates()
               .dropna()
               .set_index('FlowName')['flow_uuid'].to_dict()
               )
-process_uuids = (pd.read_csv(data_path / 'on_road_uuids.csv')
+process_uuids = (on_road_uuids
                  .filter(['ProcessName', 'process_uuid']).drop_duplicates()
                  .dropna()
                  .set_index('ProcessName')['process_uuid'].to_dict()
                  )
+creation_dates = (on_road_uuids
+                  .filter(['process_uuid', 'creation_date']).dropna()
+                  .set_index('process_uuid')['creation_date'].to_dict()
+                  )
 
 df_olca = pd.concat([df,
                      (df[['year', 'source_type', 'fuel', 'payload', 'region']]
@@ -154,12 +160,19 @@ df_olca['source_type'] = df_olca['source_type'].map(moves_inputs['tech_flows'])
 
 cond1 = df_olca['FlowName'] == 'reference_flow_var'
 cond2 = df_olca['FlowName'] == energy_flow
+# Published USLCI naming differs slightly between flows and processes:
+# flow    'Transport; combination truck, long-haul; diesel powered'
+# process 'Transport, combination truck; long-haul; diesel powered[; <region>]'
+name_body = (df_olca['source_type'] + '; '
+             + (df_olca['fuel'].str.lower()
+                               .apply(remove_parentheses_substring)
+                               .apply(fix_e85))
+             + ' powered')
+ref_name = 'Transport; ' + name_body
+proc_name = 'Transport, ' + name_body.str.replace(',', ';')
 df_olca = (df_olca
-           .assign(ProcessName = lambda x: ('Transport, ' + x['source_type'] + ', '
-                                            + (x['fuel'].str.lower()
-                                                        .apply(remove_parentheses_substring)
-                                                        .apply(fix_e85))
-                                            + ' powered, ' + x['region']))
+           .assign(ProcessName = lambda x: np.where(
+               x['region'] == 'US', proc_name, proc_name + '; ' + x['region']))
            .assign(ProcessCategory = moves_inputs.get('ProcessContext'))
            .assign(ProcessID = lambda x: x['ProcessName'].map(process_uuids)
                    .fillna(x['ProcessName'].apply(make_uuid)))
@@ -169,9 +182,7 @@ df_olca = (df_olca
            .assign(FlowType = np.where(cond1 | cond2, 'PRODUCT_FLOW',
                    'ELEMENTARY_FLOW'))
            .assign(unit = np.where(cond1, 't*km', df_olca['unit']))
-           .assign(FlowName = lambda x: np.where(cond1,
-                   x['ProcessName'].str.rsplit(',', n=1).str.get(0),
-                   x['FlowName']))
+           .assign(FlowName = lambda x: np.where(cond1, ref_name, x['FlowName']))
            .assign(Context = np.where(cond1, moves_inputs['FlowContext'],
                    df_olca['Context']))
            .assign(FlowUUID = lambda x: np.where(cond1,
@@ -183,11 +194,13 @@ df_olca = (df_olca
            .assign(FlowName = lambda x: np.where(cond2, x['fuel'], x['FlowName']))
            .assign(location = lambda x: np.where(
                x['region'] == 'US', 'US', None))
-           .assign(ProcessName = lambda x: np.where(
-               x['region'] == 'US', x['ProcessName'].str.rsplit(',', n=1).str.get(0),
-               x['ProcessName']))
-           # ^ assign location only for full U.S. process and remove substring
+           # ^ assign location only for full U.S. process
            )
+
+new_processes = sorted(set(df_olca['ProcessName']) - set(process_uuids))
+if new_processes:
+    print(f'WARNING: {len(new_processes)} processes not in on_road_uuids.csv '
+          f'will get new UUIDs, e.g. {new_processes[0]}')
 
 
 #%% Update the fuel_type_var for each process
@@ -220,12 +233,13 @@ df_olca = (df_olca
                x['default_provider']))
            )
 
-# Assign regional electricity grids as default providers
+# Assign regional USLCI electricity bridge processes as default providers
 df_olca = (df_olca
            .assign(default_provider_process = lambda x: np.where(
                x['FlowName'] == 'Electricity, AC, 120 V',
-               x['region'].map({k: 'Electricity; at user; consumption mix - ' +
-                                v['Name'] for k, v in elec_grid.items()}),
+               x['region'].map({k: 'Electricity Bridge; at user; consumption mix - ' +
+                                v['Name'] + '; USLCI to US Electricity Baseline'
+                                for k, v in elec_grid.items()}),
                x['default_provider_process']))
            .assign(default_provider = lambda x: np.where(
                x['FlowName'] == 'Electricity, AC, 120 V',
@@ -241,6 +255,44 @@ df_olca = (df_olca
 df_olca['default_provider'] = df_olca['default_provider'].replace(
     ['nan', 'None', ''], np.nan)
 df_olca.loc[df_olca['reference'] == True, 'default_provider'] = np.nan
+
+#%% Link combination trucks to vehicle materials (processing_vehicle_infra.py)
+with open(data_path / 'vehicle_infra_inputs.yaml', encoding='utf-8') as f:
+    infra_inputs = yaml.safe_load(f)
+infra_class = moves_inputs['VehicleInfra']['source_type_to_class']
+
+def infra_process_name(source_type, fuel):
+    powertrain = infra_inputs['fuel_to_powertrain'][
+        remove_parentheses_substring(fuel.lower())]
+    return infra_inputs['NamePattern'].format(
+        class_label=infra_class[source_type],
+        powertrain_label=infra_inputs['powertrains'][powertrain]['label'])
+
+def lifetime_km(source_type):
+    vmt = infra_inputs['vehicle_classes'][infra_class[source_type]]['lifetime_vmt_mi']
+    return vmt * infra_inputs['MI_TO_KM']
+
+df_infra = (df_olca
+            .query('reference == True and source_type in @infra_class')
+            .filter(['year', 'source_type', 'fuel', 'payload', 'region',
+                     'ProcessName', 'ProcessCategory', 'ProcessID', 'location'])
+            .assign(FlowName = lambda x: [infra_process_name(s, f) for s, f
+                                          in zip(x['source_type'], x['fuel'])])
+            .assign(Context = infra_inputs['FlowContext'])
+            .assign(FlowUUID = lambda x: [make_uuid(n, infra_inputs['FlowContext'])
+                                          for n in x['FlowName']])
+            .assign(FlowType = 'PRODUCT_FLOW')
+            .assign(IsInput = True)
+            .assign(reference = False)
+            .assign(unit = infra_inputs['ProductUnit'])
+            # vehicles per t*km: one vehicle over its lifetime distance x payload
+            .assign(amount = lambda x: 1 / (x['source_type'].map(lifetime_km)
+                                            * x['payload'] * SHORT_TON_to_metric_tonne))
+            .assign(description = moves_inputs['VehicleInfra']['description'])
+            .assign(default_provider_process = lambda x: x['FlowName'])
+            .assign(default_provider = lambda x: x['FlowName'].apply(make_uuid))
+            )
+df_olca = pd.concat([df_olca, df_infra], ignore_index=True)
 # df_olca.to_csv(parent_path /'moves_processed_output.csv', index=False)
 
 from flcac_utils.generate_processes import build_flow_dict
@@ -261,6 +313,8 @@ df_olca['exchange_dqi'] = format_dqi_score(moves_inputs['DQI']['Flow'])
 # drop DQI entry for reference flow
 df_olca['exchange_dqi'] = np.where(df_olca['reference'] == True,
                                     '', df_olca['exchange_dqi'])
+df_olca.loc[df_olca['FlowUUID'].isin(df_infra['FlowUUID']), 'exchange_dqi'] = (
+    format_dqi_score(moves_inputs['VehicleInfra']['Flow']))
 
 #%% prepare metadata
 from flcac_utils.generate_processes import build_location_dict
@@ -268,7 +322,7 @@ from flcac_utils.util import assign_year_to_meta, \
     extract_actors_from_process_meta, extract_dqsystems,\
     extract_sources_from_process_meta, generate_locations_from_exchange_df
 
-with open(data_path / 'MOVES_onroad_process_metadata.yaml') as f:
+with open(data_path / 'MOVES_onroad_process_metadata.yaml', encoding='utf-8') as f:
     process_meta = yaml.safe_load(f)
 
 process_meta = assign_year_to_meta(process_meta, moves_inputs['Year'])
@@ -291,6 +345,9 @@ from flcac_utils.generate_processes import \
 
 validate_exchange_data(df_olca)
 
+from exchange_ids import load_exchange_ids, assign_exchange_ids
+exchange_ids = load_exchange_ids(data_path / 'on_road_exchange_ids.csv')
+
 processes = {}
 # loop through each vehicle type and region to adjust metadata before writing processes
 for s in df_olca['source_type'].unique():
@@ -303,6 +360,10 @@ for s in df_olca['source_type'].unique():
             _process_meta['geography_description'] = _process_meta.get('geography_description_US')
         _process_meta.pop('geography_description_US')
         _process_meta.pop('vehicle_descriptions')
+        infra_completeness = _process_meta.pop('completeness_description_vehicle_infra')
+        if s in infra_class:
+            _process_meta['completeness_description'] = infra_completeness.replace(
+                '[INFRA_PROCESS]', infra_process_name(s, i.fuel))
         for k, v in _process_meta.items():
             if not isinstance(v, str): continue
             v = v.replace('[VEHICLE_TYPE]', s.title())
@@ -321,7 +382,13 @@ for s in df_olca['source_type'].unique():
                                        source_objs=source_objs,
                                        actor_objs=actor_objs,
                                        dq_objs=dq_objs,
+                                       version=PROCESS_VERSION,
                                        )
+        # Keep published creation dates and exchange IDs
+        for pid, p in p_dict.items():
+            if pid in creation_dates:
+                p.process_documentation.creation_date = creation_dates[pid]
+            assign_exchange_ids(p, exchange_ids)
         processes.update(p_dict)
 # build bridge processes
 bridge_processes = build_process_dict(df_bridge, flows, meta=moves_inputs['Bridge'])
@@ -339,4 +406,4 @@ from flcac_utils.util import extract_latest_zip
 
 extract_latest_zip(out_path,
                    parent_path,
-                   output_folder_name = Path('output') / 'moves_onroad_v1.0.0')
+                   output_folder_name = Path('output') / 'moves_onroad_v1')

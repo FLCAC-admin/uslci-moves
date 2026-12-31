@@ -1,0 +1,205 @@
+# Vehicle infrastructure (Iyer et al. 2021 MHDV vehicle-cycle materials) - Phase A inputs
+# Dataset version: v1
+# Functional unit: 1 vehicle (absolute material inventory; lb -> kg in processing)
+
+Version: v1
+Year: 2021  # Iyer et al. (2021) MHDV vehicle-cycle report year
+
+# openLCA / FLCAC categorization (4-digit NAICS). Revisit before Commons publish.
+ProcessCategory: '31-33: Manufacturing / 3361: Motor Vehicle Manufacturing'
+FlowContext: 'Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Manufacturing'
+ProductUnit: Item(s)
+
+# Naming: ILCD pattern; no acronyms in process or product-flow names.
+# Pattern: Base name; class, powertrain
+# Product reference flow name == process name (no temporal/geographic qualifiers).
+NamePattern: 'Heavy-duty truck materials; {class_label}, {powertrain_label}'
+
+# Class keys match Iyer et al. (2021) / inventory `vehicle_class` labels (human-readable).
+# lifetime_vmt_mi / gvwr_lbs feed process metadata only; Phase B amortization uses
+# MOVES payload x lifetime_km, not GVWR-based ton/tkm.
+vehicle_classes:
+  Class 6 pickup and delivery:
+    fhwa_class: Class 6
+    source_classtype: Class 6 PnD truck
+    lifetime_vmt_mi: 300000
+    gvwr_lbs: 22750.5
+  Class 8 day cab:
+    fhwa_class: Class 8
+    source_classtype: Class 8 day-cab truck
+    lifetime_vmt_mi: 1000000
+    gvwr_lbs: 46500.5
+  Class 8 sleeper cab:
+    fhwa_class: Class 8
+    source_classtype: Class 8 sleeper-cab truck
+    lifetime_vmt_mi: 1000000
+    gvwr_lbs: 46500.5
+
+# Used to fill [LIFETIME_KM] in process metadata from lifetime_vmt_mi
+MI_TO_KM: 1.609344
+
+# New product flows for materials with no USLCI target (no default provider)
+CUTOFF_CONTEXT: 'Technosphere flows / CUTOFF Flows'
+
+# New bridge processes for mapping rows with Bridge=True, keyed by BridgeFlowName.
+# Modeled on the existing USLCI hardwood bridges to USFS: the new flow sits in
+# CUTOFF_CONTEXT and each input records its intended provider in the exchange
+# description.
+BridgeActors:
+  data_generator:
+    USLCI: 'ERG'
+  data_documentor:
+    USLCI: 'ERG'
+  data_set_owner:
+    USLCI: 'National Renewable Energy Laboratory'
+
+Bridges:
+  'Surfaced dried lumber; hardwood; at planer mill':
+    ProcessName: 'Surfaced dried lumber, hardwood Bridge; USLCI to USFS'
+    ProcessCategory: 'Bridge Processes / USLCI to USFS'
+    description: |-
+      This process links an input in a USLCI process to a provider from the Forestry and Forest Products repository on the Federal LCA Commons.
+
+      The intended provider for this process is "Sawn lumber, hardwood; planed, kiln dried, packaged; at planer mill". Northeast/north central = 50.5% of production. Southeast/south central = 49.5% of production (Luppold and Bumgardner 2008)
+    sources:  # existing Commons sources: repo -> UUIDs
+      USLCI: ['672452db-aa76-4c8a-9aef-1f43b464243d']  # Luppold and Bumgardner 2008
+    providers:
+      - uuid: 8f0b0f62-57dc-4e56-be96-c7ec1566f928
+        share: 0.505
+        comment: Northeast/North central region
+      - uuid: 9cc96d01-38f5-4a5e-80bb-992d987866e1
+        share: 0.495
+        comment: Southeast region. Proxy for Southeast and south central regions.
+
+# Powertrain CSV columns -> labels (no acronyms in process/product names)
+powertrains:
+  ICEV:
+    label: internal combustion engine
+  EV:
+    label: battery electric
+  HEV:
+    label: hybrid electric
+  FCV:
+    label: fuel cell
+
+# Phase B fuel -> infra powertrain (combustion fuels -> ICEV column; electricity -> EV)
+fuel_to_powertrain:
+  diesel: ICEV
+  gasoline: ICEV
+  compressed natural gas: ICEV
+  cng: ICEV
+  electricity: EV
+
+# Mass unit conversion applied in processing (inventory stays in source lb)
+LB_TO_KG: 0.45359237
+
+# Drop exchanges where the selected powertrain amount is zero
+drop_zero_amount_rows: true
+
+# Li-ion chemistry used in the battery inventory (NMC622 columns in Iyer et al. 2021)
+li_ion_chemistry: NMC622
+
+# Battery pack weights from Iyer et al. (2021) Tables 47-49 (lb).
+# ICEV Li-ion is N/A in the source tables and is stored here as 0.
+battery_pack_mass_lb:
+  li_ion:
+    Class 6 pickup and delivery:
+      ICEV: 0
+      HEV: 131
+      EV: 3729
+      FCV: 147
+    Class 8 day cab:
+      ICEV: 0
+      HEV: 172
+      EV: 10243
+      FCV: 212
+    Class 8 sleeper cab:
+      ICEV: 0
+      HEV: 172
+      EV: 17039
+      FCV: 203
+  pb_acid:
+    Class 6 pickup and delivery:
+      ICEV: 138
+      HEV: 138
+      EV: 69
+      FCV: 69
+    Class 8 day cab:
+      ICEV: 207
+      HEV: 138
+      EV: 69
+      FCV: 69
+    Class 8 sleeper cab:
+      ICEV: 276
+      HEV: 207
+      EV: 69
+      FCV: 69
+
+# Pb-acid extracts match Tables 46-49 exactly. Li-ion extracts use unrounded
+# pack masses, so pack sums can differ from 1-decimal PDF tables
+# by tens of lb (Class 8 sleeper EV ~55 lb). Tolerances catch concat/class
+# mistakes without treating that documented rounding gap as a build failure.
+battery_pack_mass_tolerance_lb:
+  pb_acid: 0.01
+  li_ion: 60
+
+# Draft Flow DQI for vehicle-infra technosphere exchanges (review before Commons).
+# Same pedigree path as onroad (format_dqi_score / exchange_dqi).
+DQI:
+  dqSystem:
+    Process:
+      Federal LCA Commons Core Database: 'US EPA - Process Pedigree Matrix'
+    Flow:
+      Federal LCA Commons Core Database: 'US EPA - Flow Pedigree Matrix'
+
+  Process:
+    Process review:
+      score: 3
+      description: >
+        Process constructed from published Iyer et al. (2021) MHDV vehicle-cycle
+        component tables and USLCI material proxies; internally reviewed for
+        this build, not yet externally reviewed as a vehicle-materials dataset.
+    Process completeness:
+      score: 3
+      description: >
+        Vehicle material inventories include the Iyer et al. (2021) component
+        bill of materials plus Li-ion (NMC622) and Pb-acid batteries. Fluids,
+        tire and other lifetime replacements (including battery replacements),
+        forming, assembly, paint, and end-of-life are excluded. Several
+        Li-ion pack materials have no USLCI provider and are retained as
+        CUTOFF flows, so battery-electric cut-off mass share is much larger
+        than for the body-only inventory.
+
+  Flow:
+    Flow reliability:
+      score: 3
+      description: >
+        Secondary literature and Iyer et al. (2021) component composition
+        tables with name-based USLCI material proxies; weaker than measured
+        in-use emission factors.
+    Temporal correlation:
+      score: 3
+      description: >
+        Iyer et al. (2021) MHDV vehicle-cycle material data; may not match the
+        MOVES activity year used in linked transport processes.
+    Geographical correlation:
+      score: 2
+      description: >
+        US-average vehicle bill of materials applied nationally and regionally.
+    Technological correlation:
+      score: 4
+      description: >
+        Material production proxies (including planed hardwood lumber for
+        unspecified wood), Class-to-haul bridging for Phase B,
+        battery material mapping (NMC622 cathode, anode graphite, electrolyte,
+        and thermal insulation as CUTOFF or incomplete proxies), and missing
+        fluids and tire replacements.
+    Data collection:
+      score: 3
+      description: >
+        Secondary data and PDF table transcription / reconstruction; not direct
+        vehicle tear-down measurements. Some composite and each-of rows use
+        equal-split assumptions. Battery inventories are absolute pack masses
+        from Iyer et al. (2021); Li-ion ICEV cells are not applicable and are
+        treated as 0.
+

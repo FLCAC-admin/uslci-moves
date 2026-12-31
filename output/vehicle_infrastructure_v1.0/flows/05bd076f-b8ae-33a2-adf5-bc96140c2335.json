@@ -1,0 +1,20 @@
+{
+  "@type": "Flow",
+  "@id": "05bd076f-b8ae-33a2-adf5-bc96140c2335",
+  "category": "Technosphere Flows / 31-33: Manufacturing / 3361: Motor Vehicle Manufacturing",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-12-30T12:00:00Z",
+  "name": "Heavy-duty truck materials; Class 8 day cab, fuel cell",
+  "version": "01.00.000"
+}

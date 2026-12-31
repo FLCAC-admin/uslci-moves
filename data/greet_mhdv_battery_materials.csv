@@ -1,0 +1,70 @@
+vehicle_class,component,material,unit,ICEV,HEV,EV,FCV
+Class 6 pickup and delivery,Li-ion traction battery,cathode active material (NMC622),lbs,0.0,17.0271875,850.8328889,20.413
+Class 6 pickup and delivery,Li-ion traction battery,graphite/carbon anode,lbs,0.0,10.44775,527.716,12.47875
+Class 6 pickup and delivery,Li-ion traction battery,silicon,lbs,0.0,0.0,0.0,0.0
+Class 6 pickup and delivery,Li-ion traction battery,binder (PVDF),lbs,0.0,0.529,28.69377778,0.6705
+Class 6 pickup and delivery,Li-ion traction battery,copper,lbs,0.0,32.202875,590.0937778,38.293
+Class 6 pickup and delivery,Li-ion traction battery,wrought aluminum,lbs,0.0,33.45925,1142.760889,36.61675
+Class 6 pickup and delivery,Li-ion traction battery,cast aluminum,lbs,0.0,0.0,0.0,0.0
+Class 6 pickup and delivery,Li-ion traction battery,LiPF6,lbs,0.0,1.256375,41.16933333,1.49
+Class 6 pickup and delivery,Li-ion traction battery,ethylene carbonate,lbs,0.0,3.504625,112.28,4.20925
+Class 6 pickup and delivery,Li-ion traction battery,dimethyl carbonate,lbs,0.0,3.504625,112.28,4.20925
+Class 6 pickup and delivery,Li-ion traction battery,PP,lbs,0.0,1.45475,43.66444444,1.788
+Class 6 pickup and delivery,Li-ion traction battery,polyethylene (PE),lbs,0.0,0.7935,18.71333333,0.894
+Class 6 pickup and delivery,Li-ion traction battery,PET,lbs,0.0,0.39675,7.485333333,0.447
+Class 6 pickup and delivery,Li-ion traction battery,steel,lbs,0.0,0.92575,3.742666667,1.043
+Class 6 pickup and delivery,Li-ion traction battery,thermal insulation,lbs,0.0,2.049875,27.44622222,2.42125
+Class 6 pickup and delivery,Li-ion traction battery,glycol,lbs,0.0,15.9030625,218.3222222,15.496
+Class 6 pickup and delivery,Li-ion traction battery,electronic parts (BMS),lbs,0.0,8.5631875,18.71333333,8.5675
+Class 8 day cab,Li-ion traction battery,cathode active material (NMC622),lbs,0.0,23.779,2967.300889,34.0885
+Class 8 day cab,Li-ion traction battery,graphite/carbon anode,lbs,0.0,14.491,1781.751111,20.388375
+Class 8 day cab,Li-ion traction battery,silicon,lbs,0.0,0.0,0.0,0.0
+Class 8 day cab,Li-ion traction battery,binder (PVDF),lbs,0.0,0.774,95.94044444,1.07875
+Class 8 day cab,Li-ion traction battery,copper,lbs,0.0,43.602,1675.531333,55.124125
+Class 8 day cab,Li-ion traction battery,wrought aluminum,lbs,0.0,46.483,2275.159111,56.5265
+Class 8 day cab,Li-ion traction battery,cast aluminum,lbs,0.0,0.0,0.0,0.0
+Class 8 day cab,Li-ion traction battery,LiPF6,lbs,0.0,1.72,133.6313333,2.37325
+Class 8 day cab,Li-ion traction battery,ethylene carbonate,lbs,0.0,4.859,380.3353333,6.6343125
+Class 8 day cab,Li-ion traction battery,dimethyl carbonate,lbs,0.0,4.859,380.3353333,6.6343125
+Class 8 day cab,Li-ion traction battery,PP,lbs,0.0,1.978,140.4842222,2.481125
+Class 8 day cab,Li-ion traction battery,polyethylene (PE),lbs,0.0,0.903,41.11733333,1.07875
+Class 8 day cab,Li-ion traction battery,PET,lbs,0.0,0.516,20.55866667,0.64725
+Class 8 day cab,Li-ion traction battery,steel,lbs,0.0,1.075,10.27933333,1.2945
+Class 8 day cab,Li-ion traction battery,thermal insulation,lbs,0.0,2.924,58.24955556,3.7216875
+Class 8 day cab,Li-ion traction battery,glycol,lbs,0.0,15.222,308.38,14.88675
+Class 8 day cab,Li-ion traction battery,electronic parts (BMS),lbs,0.0,8.6,20.55866667,8.5760625
+Class 8 sleeper cab,Li-ion traction battery,cathode active material (NMC622),lbs,0.0,23.779,5289.393778,30.6425
+Class 8 sleeper cab,Li-ion traction battery,graphite/carbon anode,lbs,0.0,14.491,3151.977111,18.334
+Class 8 sleeper cab,Li-ion traction battery,silicon,lbs,0.0,0.0,0.0,0.0
+Class 8 sleeper cab,Li-ion traction battery,binder (PVDF),lbs,0.0,0.774,170.9933333,1.03
+Class 8 sleeper cab,Li-ion traction battery,copper,lbs,0.0,43.602,2770.092,54.0235
+Class 8 sleeper cab,Li-ion traction battery,wrought aluminum,lbs,0.0,46.483,3277.372222,55.002
+Class 8 sleeper cab,Li-ion traction battery,cast aluminum,lbs,0.0,0.0,0.0,0.0
+Class 8 sleeper cab,Li-ion traction battery,LiPF6,lbs,0.0,1.72,239.3906667,2.2145
+Class 8 sleeper cab,Li-ion traction battery,ethylene carbonate,lbs,0.0,4.859,666.874,6.18
+Class 8 sleeper cab,Li-ion traction battery,dimethyl carbonate,lbs,0.0,4.859,666.874,6.18
+Class 8 sleeper cab,Li-ion traction battery,PP,lbs,0.0,1.978,245.0904444,2.472
+Class 8 sleeper cab,Li-ion traction battery,polyethylene (PE),lbs,0.0,0.903,68.39733333,1.03
+Class 8 sleeper cab,Li-ion traction battery,PET,lbs,0.0,0.516,34.19866667,0.618
+Class 8 sleeper cab,Li-ion traction battery,steel,lbs,0.0,1.075,17.09933333,1.236
+Class 8 sleeper cab,Li-ion traction battery,thermal insulation,lbs,0.0,2.924,85.49666667,3.605
+Class 8 sleeper cab,Li-ion traction battery,glycol,lbs,0.0,15.222,393.2846667,14.729
+Class 8 sleeper cab,Li-ion traction battery,electronic parts (BMS),lbs,0.0,8.6,17.09933333,8.549
+Class 6 pickup and delivery,Pb-acid battery,PP,lbs,8.418,8.418,4.209,4.209
+Class 6 pickup and delivery,Pb-acid battery,lead,lbs,95.22,95.22,47.61,47.61
+Class 6 pickup and delivery,Pb-acid battery,sulfuric acid,lbs,10.902,10.902,5.451,5.451
+Class 6 pickup and delivery,Pb-acid battery,fiberglass (Pb-acid separator),lbs,2.898,2.898,1.449,1.449
+Class 6 pickup and delivery,Pb-acid battery,water,lbs,19.458,19.458,9.729,9.729
+Class 6 pickup and delivery,Pb-acid battery,others,lbs,1.104,1.104,0.552,0.552
+Class 8 day cab,Pb-acid battery,PP,lbs,12.627,8.418,4.209,4.209
+Class 8 day cab,Pb-acid battery,lead,lbs,142.83,95.22,47.61,47.61
+Class 8 day cab,Pb-acid battery,sulfuric acid,lbs,16.353,10.902,5.451,5.451
+Class 8 day cab,Pb-acid battery,fiberglass (Pb-acid separator),lbs,4.347,2.898,1.449,1.449
+Class 8 day cab,Pb-acid battery,water,lbs,29.187,19.458,9.729,9.729
+Class 8 day cab,Pb-acid battery,others,lbs,1.656,1.104,0.552,0.552
+Class 8 sleeper cab,Pb-acid battery,PP,lbs,16.836,12.627,4.209,4.209
+Class 8 sleeper cab,Pb-acid battery,lead,lbs,190.44,142.83,47.61,47.61
+Class 8 sleeper cab,Pb-acid battery,sulfuric acid,lbs,21.804,16.353,5.451,5.451
+Class 8 sleeper cab,Pb-acid battery,fiberglass (Pb-acid separator),lbs,5.796,4.347,1.449,1.449
+Class 8 sleeper cab,Pb-acid battery,water,lbs,38.916,29.187,9.729,9.729
+Class 8 sleeper cab,Pb-acid battery,others,lbs,2.208,1.656,0.552,0.552

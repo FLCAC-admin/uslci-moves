@@ -1,0 +1,26 @@
+{
+  "@type": "Flow",
+  "@id": "40dd6ea8-7044-3442-a72f-9f604daf0332",
+  "cas": "NaN",
+  "category": "Technosphere flows/CUTOFF Flows",
+  "description": "CUTOFF",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "formula": "NaN",
+  "isInfrastructureFlow": false,
+  "lastChange": "2026-12-30T12:00:00Z",
+  "name": "Polyvinylidene fluoride",
+  "version": "00.00.004"
+}

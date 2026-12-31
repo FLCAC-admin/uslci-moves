@@ -1,0 +1,110 @@
+{
+  "@type": "Process",
+  "@id": "82a81922-d565-3edd-a01b-1ae38d4e75b9",
+  "category": "Bridge Processes / USLCI to USFS",
+  "defaultAllocationMethod": "PHYSICAL_ALLOCATION",
+  "description": "This process links an input in a USLCI process to a provider from the Forestry and Forest Products repository on the Federal LCA Commons.\n\nThe intended provider for this process is \"Sawn lumber, hardwood; planed, kiln dried, packaged; at planer mill\". Northeast/north central = 50.5% of production. Southeast/south central = 49.5% of production (Luppold and Bumgardner 2008)",
+  "exchanges": [
+    {
+      "amount": 1.0,
+      "description": "",
+      "flow": {
+        "@type": "Flow",
+        "@id": "b8071a2d-eaf5-375d-93df-2b52662a8e7e",
+        "category": "Technosphere flows / CUTOFF Flows",
+        "name": "Surfaced dried lumber; hardwood; at planer mill"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": false,
+      "isQuantitativeReference": true,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.505,
+      "description": "{\"comment\": \"Northeast/North central region\", \"defaultProvider.@id\": \"8f0b0f62-57dc-4e56-be96-c7ec1566f928\"}",
+      "flow": {
+        "@type": "Flow",
+        "@id": "8dc452ae-e4c3-4bba-a786-2a5083506356",
+        "category": "Technosphere flows/31-33: Manufacturing/3211: Sawmills and Wood Preservation",
+        "name": "Sawn lumber, hardwood; planed, kiln dried; at planer mill"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.495,
+      "description": "{\"comment\": \"Southeast region. Proxy for Southeast and south central regions.\", \"defaultProvider.@id\": \"9cc96d01-38f5-4a5e-80bb-992d987866e1\"}",
+      "flow": {
+        "@type": "Flow",
+        "@id": "8dc452ae-e4c3-4bba-a786-2a5083506356",
+        "category": "Technosphere flows/31-33: Manufacturing/3211: Sawmills and Wood Preservation",
+        "name": "Sawn lumber, hardwood; planed, kiln dried; at planer mill"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isAvoidedProduct": false,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    }
+  ],
+  "lastChange": "2026-12-30T12:00:00Z",
+  "name": "Surfaced dried lumber, hardwood Bridge; USLCI to USFS",
+  "processDocumentation": {
+    "creationDate": "2026-12-30T12:00:00",
+    "dataDocumentor": {
+      "@type": "Actor",
+      "@id": "38e67478-a915-43d9-ad67-e25db79a4acc",
+      "category": "Organisations",
+      "name": "ERG"
+    },
+    "dataGenerator": {
+      "@type": "Actor",
+      "@id": "38e67478-a915-43d9-ad67-e25db79a4acc",
+      "category": "Organisations",
+      "name": "ERG"
+    },
+    "dataSetOwner": {
+      "@type": "Actor",
+      "@id": "f05dd60a-8d40-4909-b7e9-973efe81ed5e",
+      "category": "Organisations",
+      "name": "National Renewable Energy Laboratory"
+    },
+    "sources": [
+      {
+        "@type": "Source",
+        "@id": "672452db-aa76-4c8a-9aef-1f43b464243d",
+        "name": "Luppold and Bumgardner 2008"
+      }
+    ]
+  },
+  "processType": "UNIT_PROCESS",
+  "version": "01.00.000"
+}

@@ -1,0 +1,37 @@
+{
+  "@type": "Flow",
+  "@id": "8dc452ae-e4c3-4bba-a786-2a5083506356",
+  "category": "Technosphere flows/31-33: Manufacturing/3211: Sawmills and Wood Preservation",
+  "description": "",
+  "flowProperties": [
+    {
+      "conversionFactor": 521.04,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "category": "Technical flow properties",
+        "name": "Mass",
+        "refUnit": "kg"
+      }
+    },
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-22da-a746-0800200c9a66",
+        "category": "Technical flow properties",
+        "name": "Volume",
+        "refUnit": "m3"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "isInfrastructureFlow": false,
+  "lastChange": "2025-04-11T19:33:57.775Z",
+  "name": "Sawn lumber, hardwood; planed, kiln dried; at planer mill",
+  "tags": [
+    "Forestry and Forest Products"
+  ],
+  "version": "00.00.025"
+}
